@@ -1,0 +1,26 @@
+{
+  "name": "动物公寓 · Little Lift",
+  "short_name": "Little Lift",
+  "description": "面向幼儿的趣味英语数字电梯与动物公寓互动绘本游戏",
+  "start_url": "./index.html",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "any",
+  "background_color": "#f8f4e7",
+  "theme_color": "#345846",
+  "lang": "zh-CN",
+  "icons": [
+    {
+      "src": "./assets/icons/icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any maskable"
+    },
+    {
+      "src": "./assets/icons/icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any maskable"
+    }
+  ]
+}

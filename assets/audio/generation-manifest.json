@@ -1,0 +1,2062 @@
+{
+  "date": "2026-12-09",
+  "generated_count": 135,
+  "format": {
+    "container": "M4A (MP4)",
+    "codec": "AAC-LC",
+    "sample_rate_hz": 48000,
+    "channels": 1,
+    "bitrate_target_bps": 128000
+  },
+  "loudness": {
+    "target_lufs": -22,
+    "maximum_true_peak_dbtp": -1.5,
+    "method": "Two-pass EBU R128 linear normalization, then post-AAC measurement and gain correction if needed"
+  },
+  "trimming": {
+    "method": "Outer silence only; 5ms RMS windows with a conservative low threshold; retain 45ms onset margin and 90ms tail margin when available. No interior pause trimming."
+  },
+  "files": [
+    {
+      "path": "assets/audio/numbers/1.m4a",
+      "spoken_text": "One!",
+      "voice": {
+        "provider": "edge-tts",
+        "version": "7.4.2",
+        "voice": "en-US-AnaNeural",
+        "rate": "-10%",
+        "pitch": "+0Hz",
+        "volume": "+0%"
+      },
+      "source_sample_rate_hz": 24000,
+      "source_sha256": "8b7e388ff37db05b1a990bc43e351fda1db263d7facf25875d666ac2eec494b3",
+      "sha256": "4c27cad6bd28cfd4357044d54c18ecb91bd571086818805b03ec11e2508ac77c"
+    },
+    {
+      "path": "assets/audio/numbers/2.m4a",
+      "spoken_text": "Two!",
+      "voice": {
+        "provider": "edge-tts",
+        "version": "7.4.2",
+        "voice": "en-US-AnaNeural",
+        "rate": "-10%",
+        "pitch": "+0Hz",
+        "volume": "+0%"
+      },
+      "source_sample_rate_hz": 24000,
+      "source_sha256": "9cc18bd00d30224007eb9ed1e5441559c9a6c65ce7a5230073bbb8606b5d2d89",
+      "sha256": "6cbf11eeb729b838d50ba0e3ffc1973842a4158adea1caedbbb2a4781c809b13"
+    },
+    {
+      "path": "assets/audio/numbers/3.m4a",
+      "spoken_text": "Three!",
+      "voice": {
+        "provider": "edge-tts",
+        "version": "7.4.2",
+        "voice": "en-US-AnaNeural",
+        "rate": "-10%",
+        "pitch": "+0Hz",
+        "volume": "+0%"
+      },
+      "source_sample_rate_hz": 24000,
+      "source_sha256": "1b000830fcc5f35a1e754f03bb0f7fad2079eac40e929586344868e13fa2a27a",
+      "sha256": "3b55292df2fa92e7e32a8fe892d0b6b431ed46b3f15a6727c69c70dd554bad4b"
+    },
+    {
+      "path": "assets/audio/numbers/4.m4a",
+      "spoken_text": "Four!",
+      "voice": {
+        "provider": "edge-tts",
+        "version": "7.4.2",
+        "voice": "en-US-AnaNeural",
+        "rate": "-10%",
+        "pitch": "+0Hz",
+        "volume": "+0%"
+      },
+      "source_sample_rate_hz": 24000,
+      "source_sha256": "00971e451acbac16ed063bfbf96cc68956f7f1e27667009701159bdbe8d28834",
+      "sha256": "6e7ed6007093a1269bd8d1c0189cc9849879154d35850d230364cdeb460ba524"
+    },
+    {
+      "path": "assets/audio/numbers/5.m4a",
+      "spoken_text": "Five!",
+      "voice": {
+        "provider": "edge-tts",
+        "version": "7.4.2",
+        "voice": "en-US-AnaNeural",
+        "rate": "-10%",
+        "pitch": "+0Hz",
+        "volume": "+0%"
+      },
+      "source_sample_rate_hz": 24000,
+      "source_sha256": "d59df35806f6b39afc5d57afe4b49aeaa258f9bbb718b60eda270b3633695670",
+      "sha256": "d5667f98ba6bc9e3f6cfa19e18df059bc1fa2c2da363ee9082d05ec740943ac6"
+    },
+    {
+      "path": "assets/audio/numbers/6.m4a",
+      "spoken_text": "Six!",
+      "voice": {
+        "provider": "edge-tts",
+        "version": "7.4.2",
+        "voice": "en-US-AnaNeural",
+        "rate": "-10%",
+        "pitch": "+0Hz",
+        "volume": "+0%"
+      },
+      "source_sample_rate_hz": 24000,
+      "source_sha256": "16a5110c95b3400384b6e9399a40d15c8d568af198de5a88b1fd1d31b26ad80a",
+      "sha256": "1391c0b953950b4b6e8c34c490234f9247ef1cbee6f5c7c78ca56040c8267012"
+    },
+    {
+      "path": "assets/audio/numbers/7.m4a",
+      "spoken_text": "Seven!",
+      "voice": {
+        "provider": "edge-tts",
+        "version": "7.4.2",
+        "voice": "en-US-AnaNeural",
+        "rate": "-10%",
+        "pitch": "+0Hz",
+        "volume": "+0%"
+      },
+      "source_sample_rate_hz": 24000,
+      "source_sha256": "8488248e434f0783e98a9dd4f7cd3931ab658d39e0ee29c38af55bb1702a928f",
+      "sha256": "74a3d601d26b1a416a222f5fbde47433a817fe9e78e00f5cc553a5573904aeb4"
+    },
+    {
+      "path": "assets/audio/numbers/8.m4a",
+      "spoken_text": "Eight!",
+      "voice": {
+        "provider": "edge-tts",
+        "version": "7.4.2",
+        "voice": "en-US-AnaNeural",
+        "rate": "-10%",
+        "pitch": "+0Hz",
+        "volume": "+0%"
+      },
+      "source_sample_rate_hz": 24000,
+      "source_sha256": "2f0ac3d8cb76cd764bb79ee8d6008f59b94106dfc55cd2ea887dbf10b9dfa3e8",
+      "sha256": "da868142d5c19cc0f4f668d4ef87ed2a3ee93ae1b4a6e268b8def8dda94c31b8"
+    },
+    {
+      "path": "assets/audio/numbers/9.m4a",
+      "spoken_text": "Nine!",
+      "voice": {
+        "provider": "edge-tts",
+        "version": "7.4.2",
+        "voice": "en-US-AnaNeural",
+        "rate": "-10%",
+        "pitch": "+0Hz",
+        "volume": "+0%"
+      },
+      "source_sample_rate_hz": 24000,
+      "source_sha256": "2a30ece220969c81f3987eb2f72d4592938c7627580ba5a3fd8d4c450957e73f",
+      "sha256": "c4f8d3f388d78c410468bd87ff610bfd6a96c812ce1f900180ef42ae773ce513"
+    },
+    {
+      "path": "assets/audio/numbers/10.m4a",
+      "spoken_text": "Ten!",
+      "voice": {
+        "provider": "edge-tts",
+        "version": "7.4.2",
+        "voice": "en-US-AnaNeural",
+        "rate": "-10%",
+        "pitch": "+0Hz",
+        "volume": "+0%"
+      },
+      "source_sample_rate_hz": 24000,
+      "source_sha256": "f22585ae417364bd1f691e23f8bacb8045bd75a71192d0769d626f68e3a48a2c",
+      "sha256": "1689a826192754b6348bd256097e901896f30c822e1aed407b22fc553673704e"
+    },
+    {
+      "path": "assets/audio/numbers/11.m4a",
+      "spoken_text": "Eleven!",
+      "voice": {
+        "provider": "edge-tts",
+        "version": "7.4.2",
+        "voice": "en-US-AnaNeural",
+        "rate": "-10%",
+        "pitch": "+0Hz",
+        "volume": "+0%"
+      },
+      "source_sample_rate_hz": 24000,
+      "source_sha256": "ec3f170be023481080ad2d0301f7b89eee5f887993248e92379885a23ea357b9",
+      "sha256": "70ea59d8b8436b5abae0e4264760c684b640663f2e4e03a542ab864c0144f8c3"
+    },
+    {
+      "path": "assets/audio/numbers/12.m4a",
+      "spoken_text": "Twelve!",
+      "voice": {
+        "provider": "edge-tts",
+        "version": "7.4.2",
+        "voice": "en-US-AnaNeural",
+        "rate": "-10%",
+        "pitch": "+0Hz",
+        "volume": "+0%"
+      },
+      "source_sample_rate_hz": 24000,
+      "source_sha256": "851e1d89922766841be8334ff7f850fab23a5c13f248fa5f3407d868c76016a7",
+      "sha256": "732f4345a4038f9b5f9c1e0e5d8cfbe619956bb5fb788949e9e3bd2ae488ebf4"
+    },
+    {
+      "path": "assets/audio/numbers/13.m4a",
+      "spoken_text": "Thirteen!",
+      "voice": {
+        "provider": "edge-tts",
+        "version": "7.4.2",
+        "voice": "en-US-AnaNeural",
+        "rate": "-10%",
+        "pitch": "+0Hz",
+        "volume": "+0%"
+      },
+      "source_sample_rate_hz": 24000,
+      "source_sha256": "6d33336b0c2b53a16a8a9b6e8c9b5ed921f39c3adc3d1ba62aaa521d493efd0e",
+      "sha256": "fa9cc576053c4875b80239e3aa08181ff1a2fb763a76c9fb83d98ad3fe45a117"
+    },
+    {
+      "path": "assets/audio/numbers/14.m4a",
+      "spoken_text": "Fourteen!",
+      "voice": {
+        "provider": "edge-tts",
+        "version": "7.4.2",
+        "voice": "en-US-AnaNeural",
+        "rate": "-10%",
+        "pitch": "+0Hz",
+        "volume": "+0%"
+      },
+      "source_sample_rate_hz": 24000,
+      "source_sha256": "2758c93a1f0713aff751ae19748f38c8f8ffe7ec1a8f9b4173f6c8b20851b523",
+      "sha256": "39bf198d2fdc8977e60865a561910bdb6e1931c312f708e045b7043eb51b7037"
+    },
+    {
+      "path": "assets/audio/numbers/15.m4a",
+      "spoken_text": "Fifteen!",
+      "voice": {
+        "provider": "edge-tts",
+        "version": "7.4.2",
+        "voice": "en-US-AnaNeural",
+        "rate": "-10%",
+        "pitch": "+0Hz",
+        "volume": "+0%"
+      },
+      "source_sample_rate_hz": 24000,
+      "source_sha256": "f31f832274e2330cd2fae0ffdb4725f4decdb9a796503c4984deb6b67caf9bca",
+      "sha256": "61d03ff1b7050ceb782fdb0d07cf21f6b35671ee15a5d5cbbe91148f99cfa764"
+    },
+    {
+      "path": "assets/audio/numbers/16.m4a",
+      "spoken_text": "Sixteen!",
+      "voice": {
+        "provider": "edge-tts",
+        "version": "7.4.2",
+        "voice": "en-US-AnaNeural",
+        "rate": "-10%",
+        "pitch": "+0Hz",
+        "volume": "+0%"
+      },
+      "source_sample_rate_hz": 24000,
+      "source_sha256": "628c555ba2a56368ec7b2c9ba3d762ea0a4e88f6b4ceb0e407e7d1cec3226b58",
+      "sha256": "2e6cf2c20f158d1f9bf3c33a05ab04d588dfad76e1337031a61c1991e44dd127"
+    },
+    {
+      "path": "assets/audio/numbers/17.m4a",
+      "spoken_text": "Seventeen!",
+      "voice": {
+        "provider": "edge-tts",
+        "version": "7.4.2",
+        "voice": "en-US-AnaNeural",
+        "rate": "-10%",
+        "pitch": "+0Hz",
+        "volume": "+0%"
+      },
+      "source_sample_rate_hz": 24000,
+      "source_sha256": "5443a893653bedbe53dfb10609a18920d72273a959e5e7c3b1014466079cdc73",
+      "sha256": "a1923a97189ced9752fe09cd9ff76aa05167dbaa90c70752cc0c422676554e5f"
+    },
+    {
+      "path": "assets/audio/numbers/18.m4a",
+      "spoken_text": "Eighteen!",
+      "voice": {
+        "provider": "edge-tts",
+        "version": "7.4.2",
+        "voice": "en-US-AnaNeural",
+        "rate": "-10%",
+        "pitch": "+0Hz",
+        "volume": "+0%"
+      },
+      "source_sample_rate_hz": 24000,
+      "source_sha256": "2ae4d5757f7b22c569c6095e53024964df9df1a2b1860c24b3669d4ece58991a",
+      "sha256": "d79113deb0a4537360f31aad40a95fd57c0cb0798d3358d7944541f8388abcb5"
+    },
+    {
+      "path": "assets/audio/numbers/19.m4a",
+      "spoken_text": "Nineteen!",
+      "voice": {
+        "provider": "edge-tts",
+        "version": "7.4.2",
+        "voice": "en-US-AnaNeural",
+        "rate": "-10%",
+        "pitch": "+0Hz",
+        "volume": "+0%"
+      },
+      "source_sample_rate_hz": 24000,
+      "source_sha256": "54ab19020e4979dd09fe603f3f5f0db99d46368717ee7569cc9a130b367d6566",
+      "sha256": "98e3dda43be9f999f568a503a8698cc662652a5ec4c595a4fe563705e6331b98"
+    },
+    {
+      "path": "assets/audio/numbers/20.m4a",
+      "spoken_text": "Twenty!",
+      "voice": {
+        "provider": "edge-tts",
+        "version": "7.4.2",
+        "voice": "en-US-AnaNeural",
+        "rate": "-10%",
+        "pitch": "+0Hz",
+        "volume": "+0%"
+      },
+      "source_sample_rate_hz": 24000,
+      "source_sha256": "a0b7b2a4adcfc397033a48a7f60535abf3f0384b97b95b232a29cc38f4e7aded",
+      "sha256": "ea484b4c87fc0525a3a71244e55b1293aee74dd90ee31060cb9856396f708f0f"
+    },
+    {
+      "path": "assets/audio/numbers/21.m4a",
+      "spoken_text": "Twenty-one!",
+      "voice": {
+        "provider": "edge-tts",
+        "version": "7.4.2",
+        "voice": "en-US-AnaNeural",
+        "rate": "-10%",
+        "pitch": "+0Hz",
+        "volume": "+0%"
+      },
+      "source_sample_rate_hz": 24000,
+      "source_sha256": "76adf2482be107dc48cccecf098e5b246bcebbf5a0be8f94606120a8e8a3a8e4",
+      "sha256": "a31126c1164f1abbbcb640ee8155efb3275f1fd999c4f22646b96da9cd27d4aa"
+    },
+    {
+      "path": "assets/audio/numbers/22.m4a",
+      "spoken_text": "Twenty-two!",
+      "voice": {
+        "provider": "edge-tts",
+        "version": "7.4.2",
+        "voice": "en-US-AnaNeural",
+        "rate": "-10%",
+        "pitch": "+0Hz",
+        "volume": "+0%"
+      },
+      "source_sample_rate_hz": 24000,
+      "source_sha256": "52f7470b5c2a1a8bd6e0c532b3516cec4d89cb8935acab5c18ae4013ce190078",
+      "sha256": "2fb15fc9affb7e920575b930a304d20bebb6b2f09dc9a0f697763b644c892ccf"
+    },
+    {
+      "path": "assets/audio/numbers/23.m4a",
+      "spoken_text": "Twenty-three!",
+      "voice": {
+        "provider": "edge-tts",
+        "version": "7.4.2",
+        "voice": "en-US-AnaNeural",
+        "rate": "-10%",
+        "pitch": "+0Hz",
+        "volume": "+0%"
+      },
+      "source_sample_rate_hz": 24000,
+      "source_sha256": "a0495ecefb2012ee67ff0c7e4ae8ba0546e924a9597d87220ea80bf3d3dcea68",
+      "sha256": "444eab7021131b73051a803b9dcc5bc59569894818ca56a13a668d3b9013d104"
+    },
+    {
+      "path": "assets/audio/numbers/24.m4a",
+      "spoken_text": "Twenty-four!",
+      "voice": {
+        "provider": "edge-tts",
+        "version": "7.4.2",
+        "voice": "en-US-AnaNeural",
+        "rate": "-10%",
+        "pitch": "+0Hz",
+        "volume": "+0%"
+      },
+      "source_sample_rate_hz": 24000,
+      "source_sha256": "d1945e3dbbe152a67e630e9c57351defbad140eddad6b94b656f8e143c986b33",
+      "sha256": "44d2d5f28c4e1bf06e896e3d0d4558907cd8c6f192f34e1ad2c79c79f9b51942"
+    },
+    {
+      "path": "assets/audio/numbers/25.m4a",
+      "spoken_text": "Twenty-five!",
+      "voice": {
+        "provider": "edge-tts",
+        "version": "7.4.2",
+        "voice": "en-US-AnaNeural",
+        "rate": "-10%",
+        "pitch": "+0Hz",
+        "volume": "+0%"
+      },
+      "source_sample_rate_hz": 24000,
+      "source_sha256": "34d76ba80d178d9eafd198671209e0e516a94beca61ee60263528c020d118643",
+      "sha256": "975b96e469418034c215d69f7179a8c2f09a2967c8aa8d7600dbabb3238102e8"
+    },
+    {
+      "path": "assets/audio/numbers/26.m4a",
+      "spoken_text": "Twenty-six!",
+      "voice": {
+        "provider": "edge-tts",
+        "version": "7.4.2",
+        "voice": "en-US-AnaNeural",
+        "rate": "-10%",
+        "pitch": "+0Hz",
+        "volume": "+0%"
+      },
+      "source_sample_rate_hz": 24000,
+      "source_sha256": "dba3917b00781bbaee2654723215fae5710d6598629140e80c3799bfb32404c2",
+      "sha256": "f5ceff01eb024dbbb16c5b660be4fe8557a926768eb4e47c1b5f62810b76f7ae"
+    },
+    {
+      "path": "assets/audio/numbers/27.m4a",
+      "spoken_text": "Twenty-seven!",
+      "voice": {
+        "provider": "edge-tts",
+        "version": "7.4.2",
+        "voice": "en-US-AnaNeural",
+        "rate": "-10%",
+        "pitch": "+0Hz",
+        "volume": "+0%"
+      },
+      "source_sample_rate_hz": 24000,
+      "source_sha256": "6e77fb183b0f126f40638e5af38890c1367d8b2c8d10de0d7ff98c5b50a0225f",
+      "sha256": "633adecd4272cfe8837e7be9241df9215af7793a14a4ac075afe8dddea37de39"
+    },
+    {
+      "path": "assets/audio/numbers/28.m4a",
+      "spoken_text": "Twenty-eight!",
+      "voice": {
+        "provider": "edge-tts",
+        "version": "7.4.2",
+        "voice": "en-US-AnaNeural",
+        "rate": "-10%",
+        "pitch": "+0Hz",
+        "volume": "+0%"
+      },
+      "source_sample_rate_hz": 24000,
+      "source_sha256": "db2120aa0f4ea9d46d6d3ea7cc8c0f42da0b052bf486472b87cf91f38c1c559d",
+      "sha256": "0d13c99023d88dde580ebbdfa9bda19fb071551d79d52df3f65fc66d9d92261b"
+    },
+    {
+      "path": "assets/audio/numbers/29.m4a",
+      "spoken_text": "Twenty-nine!",
+      "voice": {
+        "provider": "edge-tts",
+        "version": "7.4.2",
+        "voice": "en-US-AnaNeural",
+        "rate": "-10%",
+        "pitch": "+0Hz",
+        "volume": "+0%"
+      },
+      "source_sample_rate_hz": 24000,
+      "source_sha256": "58db02a338b0466de1c83db93d33350e1c496476b608cf626a0d5bde0f04cc66",
+      "sha256": "739fe1b0698291bdd03c8d39b2fb5e00700d270367e21877045d7c3921681170"
+    },
+    {
+      "path": "assets/audio/numbers/30.m4a",
+      "spoken_text": "Thirty!",
+      "voice": {
+        "provider": "edge-tts",
+        "version": "7.4.2",
+        "voice": "en-US-AnaNeural",
+        "rate": "-10%",
+        "pitch": "+0Hz",
+        "volume": "+0%"
+      },
+      "source_sample_rate_hz": 24000,
+      "source_sha256": "c52c9c9ffb0b0d651bfe076192187b41377058eafa4e01a04cb1fc27f9901f9c",
+      "sha256": "01e4ead366c4c2efb08327c0f3d116d263095f02ddf7d5351ed339bf0a2c556c"
+    },
+    {
+      "path": "assets/audio/numbers/31.m4a",
+      "spoken_text": "Thirty-one!",
+      "voice": {
+        "provider": "edge-tts",
+        "version": "7.4.2",
+        "voice": "en-US-AnaNeural",
+        "rate": "-10%",
+        "pitch": "+0Hz",
+        "volume": "+0%"
+      },
+      "source_sample_rate_hz": 24000,
+      "source_sha256": "b1d66451a7748709362bd52e3810b9a67e56c22f2058b6b720ffa5932b62d052",
+      "sha256": "9dd98ea2e2be16a2a66278cc3db193557ae968b568bb03a9c871d1f9c54f3021"
+    },
+    {
+      "path": "assets/audio/numbers/32.m4a",
+      "spoken_text": "Thirty-two!",
+      "voice": {
+        "provider": "edge-tts",
+        "version": "7.4.2",
+        "voice": "en-US-AnaNeural",
+        "rate": "-10%",
+        "pitch": "+0Hz",
+        "volume": "+0%"
+      },
+      "source_sample_rate_hz": 24000,
+      "source_sha256": "0ecc3695de61212c145f9c2effb94cf24823278200b8fb9a650563d58fba3cad",
+      "sha256": "64764b7448323cf8db2c776b4abc2b62e7334757d95311de82dd3245dd239c6a"
+    },
+    {
+      "path": "assets/audio/numbers/33.m4a",
+      "spoken_text": "Thirty-three!",
+      "voice": {
+        "provider": "edge-tts",
+        "version": "7.4.2",
+        "voice": "en-US-AnaNeural",
+        "rate": "-10%",
+        "pitch": "+0Hz",
+        "volume": "+0%"
+      },
+      "source_sample_rate_hz": 24000,
+      "source_sha256": "009db01afa82d9a0ac4abb614f8a71ab859446d4b2f0af0c35887c92132f3c28",
+      "sha256": "f1ee30726ebf2c91262a0e247cea4712865ea593fc99f1385476c1556aa5ce52"
+    },
+    {
+      "path": "assets/audio/numbers/34.m4a",
+      "spoken_text": "Thirty-four!",
+      "voice": {
+        "provider": "edge-tts",
+        "version": "7.4.2",
+        "voice": "en-US-AnaNeural",
+        "rate": "-10%",
+        "pitch": "+0Hz",
+        "volume": "+0%"
+      },
+      "source_sample_rate_hz": 24000,
+      "source_sha256": "145819ed73ea3c7afa2b249c4b73a68d8fb6b650c7807149bf3ccc77a942c22d",
+      "sha256": "e6e1e4bdcc41f9ec8c0310b20cfa09943a85c49043dc8087c9dd7dcdb390cd36"
+    },
+    {
+      "path": "assets/audio/numbers/35.m4a",
+      "spoken_text": "Thirty-five!",
+      "voice": {
+        "provider": "edge-tts",
+        "version": "7.4.2",
+        "voice": "en-US-AnaNeural",
+        "rate": "-10%",
+        "pitch": "+0Hz",
+        "volume": "+0%"
+      },
+      "source_sample_rate_hz": 24000,
+      "source_sha256": "281d32f56624d03f36bffda6f59c6df26df39be82abcd34aa6e0b9d0264569c0",
+      "sha256": "cef070ad779788821c95b41494f4f96dc7c6f05fa5862da85255f2d7872ca7ba"
+    },
+    {
+      "path": "assets/audio/numbers/36.m4a",
+      "spoken_text": "Thirty-six!",
+      "voice": {
+        "provider": "edge-tts",
+        "version": "7.4.2",
+        "voice": "en-US-AnaNeural",
+        "rate": "-10%",
+        "pitch": "+0Hz",
+        "volume": "+0%"
+      },
+      "source_sample_rate_hz": 24000,
+      "source_sha256": "b3b1a2cb56e3f04fc32321e3f37c4031588f5eb28ea2649f8816bddbc1138f46",
+      "sha256": "cf5517763681798af35d6c24ac656b0d6dd12f1040302ceaa95ea1e6433339f0"
+    },
+    {
+      "path": "assets/audio/numbers/37.m4a",
+      "spoken_text": "Thirty-seven!",
+      "voice": {
+        "provider": "edge-tts",
+        "version": "7.4.2",
+        "voice": "en-US-AnaNeural",
+        "rate": "-10%",
+        "pitch": "+0Hz",
+        "volume": "+0%"
+      },
+      "source_sample_rate_hz": 24000,
+      "source_sha256": "297935c605ae859be2ecd17f594e67f2ba9861b13c862f4c6a058269afdef169",
+      "sha256": "53eaf650dafac0261246e9d0f7532cb5fd1d06c3f832c85a635c9ddb8b3f10e3"
+    },
+    {
+      "path": "assets/audio/numbers/38.m4a",
+      "spoken_text": "Thirty-eight!",
+      "voice": {
+        "provider": "edge-tts",
+        "version": "7.4.2",
+        "voice": "en-US-AnaNeural",
+        "rate": "-10%",
+        "pitch": "+0Hz",
+        "volume": "+0%"
+      },
+      "source_sample_rate_hz": 24000,
+      "source_sha256": "b5677341230ef1a24485bf731be20a5267c0533708af5207cb7e8cf25dd3ac4f",
+      "sha256": "7fdca90ce5b1ade1d0be220464f4f17032144b0e829f9b93834dec8413ce3fcd"
+    },
+    {
+      "path": "assets/audio/numbers/39.m4a",
+      "spoken_text": "Thirty-nine!",
+      "voice": {
+        "provider": "edge-tts",
+        "version": "7.4.2",
+        "voice": "en-US-AnaNeural",
+        "rate": "-10%",
+        "pitch": "+0Hz",
+        "volume": "+0%"
+      },
+      "source_sample_rate_hz": 24000,
+      "source_sha256": "c07282f2ceab448b281d5b6ee651e8745908645ee5889819979e398b04ec467f",
+      "sha256": "4978e73c626e404b44a87f5cd8dbbf61b6c19e60a8786a0c6f883d5ffc280ed6"
+    },
+    {
+      "path": "assets/audio/numbers/40.m4a",
+      "spoken_text": "Forty!",
+      "voice": {
+        "provider": "edge-tts",
+        "version": "7.4.2",
+        "voice": "en-US-AnaNeural",
+        "rate": "-10%",
+        "pitch": "+0Hz",
+        "volume": "+0%"
+      },
+      "source_sample_rate_hz": 24000,
+      "source_sha256": "45708c016c1b0bba69415fb0b33c422f4ac6c8cb1ac5a3bdf63a5be7f1be7384",
+      "sha256": "0b1e9fb7cbc95bffe985b211a63f3d38c6f14af26eb6facf65a621c9213781ae"
+    },
+    {
+      "path": "assets/audio/numbers/41.m4a",
+      "spoken_text": "Forty-one!",
+      "voice": {
+        "provider": "edge-tts",
+        "version": "7.4.2",
+        "voice": "en-US-AnaNeural",
+        "rate": "-10%",
+        "pitch": "+0Hz",
+        "volume": "+0%"
+      },
+      "source_sample_rate_hz": 24000,
+      "source_sha256": "8df75a6a3f7db7729348246440a8e19d4e49272b71ed817d795122aed42e7d35",
+      "sha256": "99940363792bacb209af746a80ea0005a5bebd7b35a7c10bc9c52103dc26c159"
+    },
+    {
+      "path": "assets/audio/numbers/42.m4a",
+      "spoken_text": "Forty-two!",
+      "voice": {
+        "provider": "edge-tts",
+        "version": "7.4.2",
+        "voice": "en-US-AnaNeural",
+        "rate": "-10%",
+        "pitch": "+0Hz",
+        "volume": "+0%"
+      },
+      "source_sample_rate_hz": 24000,
+      "source_sha256": "e8d89deb013607544d178ee59253911972d70497e4b3e18453076355b448d1d0",
+      "sha256": "f3b24c1c7ab678adbf40aec181cb35e33b11f21d9ca3949563d58da8fbae77ba"
+    },
+    {
+      "path": "assets/audio/numbers/43.m4a",
+      "spoken_text": "Forty-three!",
+      "voice": {
+        "provider": "edge-tts",
+        "version": "7.4.2",
+        "voice": "en-US-AnaNeural",
+        "rate": "-10%",
+        "pitch": "+0Hz",
+        "volume": "+0%"
+      },
+      "source_sample_rate_hz": 24000,
+      "source_sha256": "f05df5699bb1d98b45bc8d1a7263a9a24bb08d48a7ed4e4d6b70d5321534dc97",
+      "sha256": "166ceb7c179bc6909fcf5b0e20b65a66ab5d789baea815608b86be7efc684783"
+    },
+    {
+      "path": "assets/audio/numbers/44.m4a",
+      "spoken_text": "Forty-four!",
+      "voice": {
+        "provider": "edge-tts",
+        "version": "7.4.2",
+        "voice": "en-US-AnaNeural",
+        "rate": "-10%",
+        "pitch": "+0Hz",
+        "volume": "+0%"
+      },
+      "source_sample_rate_hz": 24000,
+      "source_sha256": "82d8034a26312d69fce597e802a8502e1c15897fa4101badda5fe931b4467198",
+      "sha256": "bb36109959b924476cbcbe7473ad2f6cbe800ae7029401eb7b103b17a983911a"
+    },
+    {
+      "path": "assets/audio/numbers/45.m4a",
+      "spoken_text": "Forty-five!",
+      "voice": {
+        "provider": "edge-tts",
+        "version": "7.4.2",
+        "voice": "en-US-AnaNeural",
+        "rate": "-10%",
+        "pitch": "+0Hz",
+        "volume": "+0%"
+      },
+      "source_sample_rate_hz": 24000,
+      "source_sha256": "e9e2cb18086bf3a05e4e0b14a6b11ad2d3fd7dadc51545a75090302624bdf2b3",
+      "sha256": "d2751da528d2d197221a1cd1920495d530f387b5005f015977487ebf47d0bfed"
+    },
+    {
+      "path": "assets/audio/numbers/46.m4a",
+      "spoken_text": "Forty-six!",
+      "voice": {
+        "provider": "edge-tts",
+        "version": "7.4.2",
+        "voice": "en-US-AnaNeural",
+        "rate": "-10%",
+        "pitch": "+0Hz",
+        "volume": "+0%"
+      },
+      "source_sample_rate_hz": 24000,
+      "source_sha256": "2a356089af421a10ae072b6612f7dbc5d46209de16e58bfd9342ec5abe45f936",
+      "sha256": "68969e0b1079b067976d010726de41af19f6390c73a4d2053b604a3d8c90ff97"
+    },
+    {
+      "path": "assets/audio/numbers/47.m4a",
+      "spoken_text": "Forty-seven!",
+      "voice": {
+        "provider": "edge-tts",
+        "version": "7.4.2",
+        "voice": "en-US-AnaNeural",
+        "rate": "-10%",
+        "pitch": "+0Hz",
+        "volume": "+0%"
+      },
+      "source_sample_rate_hz": 24000,
+      "source_sha256": "2f4c35e61aacbb950cca84ebed4a041d255e7430d855712a72ae3f720ae14531",
+      "sha256": "e0f853da6233c85228cae4dbb1b0bad6bae805e449a22be2542fc6b9a3372a25"
+    },
+    {
+      "path": "assets/audio/numbers/48.m4a",
+      "spoken_text": "Forty-eight!",
+      "voice": {
+        "provider": "edge-tts",
+        "version": "7.4.2",
+        "voice": "en-US-AnaNeural",
+        "rate": "-10%",
+        "pitch": "+0Hz",
+        "volume": "+0%"
+      },
+      "source_sample_rate_hz": 24000,
+      "source_sha256": "6f95a7ba089959026ce1a03f55ece3ee860ddcb1047819ad8db8dedd577fa732",
+      "sha256": "6363614732e69be34694c54b1c8a734ded104f1a2e9cc369252ec248ab53e7a6"
+    },
+    {
+      "path": "assets/audio/numbers/49.m4a",
+      "spoken_text": "Forty-nine!",
+      "voice": {
+        "provider": "edge-tts",
+        "version": "7.4.2",
+        "voice": "en-US-AnaNeural",
+        "rate": "-10%",
+        "pitch": "+0Hz",
+        "volume": "+0%"
+      },
+      "source_sample_rate_hz": 24000,
+      "source_sha256": "68991f92204eeb58366d5d492d405c1ae3434c8518d370b261a2df0af57c6eca",
+      "sha256": "c8526baae8ca7cf8f12e97743fb31e9295c810e7afaed352f97c5aee450b0af8"
+    },
+    {
+      "path": "assets/audio/numbers/50.m4a",
+      "spoken_text": "Fifty!",
+      "voice": {
+        "provider": "edge-tts",
+        "version": "7.4.2",
+        "voice": "en-US-AnaNeural",
+        "rate": "-10%",
+        "pitch": "+0Hz",
+        "volume": "+0%"
+      },
+      "source_sample_rate_hz": 24000,
+      "source_sha256": "1b6b5af112e43e066f2f89dcefe6d6c4b3c122e93a89bb1e8d9ab3a13a3a06ce",
+      "sha256": "5ff9889826c877b6da82bab9882089fac05cebab66795e6766c8d83cefa3e858"
+    },
+    {
+      "path": "assets/audio/numbers/51.m4a",
+      "spoken_text": "Fifty-one!",
+      "voice": {
+        "provider": "edge-tts",
+        "version": "7.4.2",
+        "voice": "en-US-AnaNeural",
+        "rate": "-10%",
+        "pitch": "+0Hz",
+        "volume": "+0%"
+      },
+      "source_sample_rate_hz": 24000,
+      "source_sha256": "640d6a8deb6ccc87c31d8c8d7a81a6cd3e71bf9a26abded740fcf0059452eab0",
+      "sha256": "3690f538e981699dea3f9e65d38ba7d7a20b46b3b7f70a25aa9c4ed3705b2d29"
+    },
+    {
+      "path": "assets/audio/numbers/52.m4a",
+      "spoken_text": "Fifty-two!",
+      "voice": {
+        "provider": "edge-tts",
+        "version": "7.4.2",
+        "voice": "en-US-AnaNeural",
+        "rate": "-10%",
+        "pitch": "+0Hz",
+        "volume": "+0%"
+      },
+      "source_sample_rate_hz": 24000,
+      "source_sha256": "62af00e5fc9b80c98402316b60c12e2086b766825b588d1c0117eadde87d4f96",
+      "sha256": "599b1a1d3719da533a4036d0e7978c55323df5de5a55d7d3db449abcda90a64d"
+    },
+    {
+      "path": "assets/audio/numbers/53.m4a",
+      "spoken_text": "Fifty-three!",
+      "voice": {
+        "provider": "edge-tts",
+        "version": "7.4.2",
+        "voice": "en-US-AnaNeural",
+        "rate": "-10%",
+        "pitch": "+0Hz",
+        "volume": "+0%"
+      },
+      "source_sample_rate_hz": 24000,
+      "source_sha256": "3258bf1f34f5f15d31350096add23fa5189da51f40e01847a6733ec8d2d14791",
+      "sha256": "4dbe08a6ceb77e72d4bae229b6467b32ac03ffa528ed4df1be849bf4212ac492"
+    },
+    {
+      "path": "assets/audio/numbers/54.m4a",
+      "spoken_text": "Fifty-four!",
+      "voice": {
+        "provider": "edge-tts",
+        "version": "7.4.2",
+        "voice": "en-US-AnaNeural",
+        "rate": "-10%",
+        "pitch": "+0Hz",
+        "volume": "+0%"
+      },
+      "source_sample_rate_hz": 24000,
+      "source_sha256": "623d53863a460c133ad78ecf6904f6e68276e7bb4695118f5367b559adcc3da0",
+      "sha256": "86683e44e34fc936f9e47424d9905bfab247b05fb813c09d48b8669e7bbd374f"
+    },
+    {
+      "path": "assets/audio/numbers/55.m4a",
+      "spoken_text": "Fifty-five!",
+      "voice": {
+        "provider": "edge-tts",
+        "version": "7.4.2",
+        "voice": "en-US-AnaNeural",
+        "rate": "-10%",
+        "pitch": "+0Hz",
+        "volume": "+0%"
+      },
+      "source_sample_rate_hz": 24000,
+      "source_sha256": "cfd483789b14c18a3475014721ca8af2cd683bfcccb61f0c173465f2e3d17339",
+      "sha256": "78f296ac5d989c751ee5f47f970613859396636b4753f1ee5649a378c04caf54"
+    },
+    {
+      "path": "assets/audio/numbers/56.m4a",
+      "spoken_text": "Fifty-six!",
+      "voice": {
+        "provider": "edge-tts",
+        "version": "7.4.2",
+        "voice": "en-US-AnaNeural",
+        "rate": "-10%",
+        "pitch": "+0Hz",
+        "volume": "+0%"
+      },
+      "source_sample_rate_hz": 24000,
+      "source_sha256": "a274f061ff298441d19cbcb23f7cd380d27ad1573f00a9fff4e1eb94fdaa8bb6",
+      "sha256": "94fbec23e8f1889b76c018f18ddf795b259e2b503702139e0a18150954c2f63e"
+    },
+    {
+      "path": "assets/audio/numbers/57.m4a",
+      "spoken_text": "Fifty-seven!",
+      "voice": {
+        "provider": "edge-tts",
+        "version": "7.4.2",
+        "voice": "en-US-AnaNeural",
+        "rate": "-10%",
+        "pitch": "+0Hz",
+        "volume": "+0%"
+      },
+      "source_sample_rate_hz": 24000,
+      "source_sha256": "0c604e640a93a5e8d967301e618276d9d9b389bd0a055c1eef0be9e30eefff2b",
+      "sha256": "eff20520c1c4c185dd5b382d3ad0c5d20a5f608e68ad75c70ddbff4e8207da98"
+    },
+    {
+      "path": "assets/audio/numbers/58.m4a",
+      "spoken_text": "Fifty-eight!",
+      "voice": {
+        "provider": "edge-tts",
+        "version": "7.4.2",
+        "voice": "en-US-AnaNeural",
+        "rate": "-10%",
+        "pitch": "+0Hz",
+        "volume": "+0%"
+      },
+      "source_sample_rate_hz": 24000,
+      "source_sha256": "74ec7a743fea25f7ae858df69adf727e2d4657a651f3017faad56488b1bc5a0a",
+      "sha256": "0d7e13bd14d5405ba04384a870f465fc11097631b8ff28ab9fd63f8c50e8e7ea"
+    },
+    {
+      "path": "assets/audio/numbers/59.m4a",
+      "spoken_text": "Fifty-nine!",
+      "voice": {
+        "provider": "edge-tts",
+        "version": "7.4.2",
+        "voice": "en-US-AnaNeural",
+        "rate": "-10%",
+        "pitch": "+0Hz",
+        "volume": "+0%"
+      },
+      "source_sample_rate_hz": 24000,
+      "source_sha256": "ba61f1af06e218ff0d30b26ac79cbbc8849cc88717a4cecab48da4ca75a1d59a",
+      "sha256": "7176b11b82e2dcce39ac9e4b8e2b303662b38e14c85836feefe5703a8c89c924"
+    },
+    {
+      "path": "assets/audio/numbers/60.m4a",
+      "spoken_text": "Sixty!",
+      "voice": {
+        "provider": "edge-tts",
+        "version": "7.4.2",
+        "voice": "en-US-AnaNeural",
+        "rate": "-10%",
+        "pitch": "+0Hz",
+        "volume": "+0%"
+      },
+      "source_sample_rate_hz": 24000,
+      "source_sha256": "50830169dfd4abc66c72e287513f6030f1392b323134d620d94daa0da7eb49a0",
+      "sha256": "1edccf3079bf55c1c4d7c34760059d04be36bb3d5f2c6c31adda2f7f176871ae"
+    },
+    {
+      "path": "assets/audio/numbers/61.m4a",
+      "spoken_text": "Sixty-one!",
+      "voice": {
+        "provider": "edge-tts",
+        "version": "7.4.2",
+        "voice": "en-US-AnaNeural",
+        "rate": "-10%",
+        "pitch": "+0Hz",
+        "volume": "+0%"
+      },
+      "source_sample_rate_hz": 24000,
+      "source_sha256": "bdd3251153e1880798f6732f4d4e19edd79f9eb8e46fd65b8856a3ff0bb49800",
+      "sha256": "a318173fb054e7960577722e40d9ab5171f072f95eacf53ddcaa263cbc0baecd"
+    },
+    {
+      "path": "assets/audio/numbers/62.m4a",
+      "spoken_text": "Sixty-two!",
+      "voice": {
+        "provider": "edge-tts",
+        "version": "7.4.2",
+        "voice": "en-US-AnaNeural",
+        "rate": "-10%",
+        "pitch": "+0Hz",
+        "volume": "+0%"
+      },
+      "source_sample_rate_hz": 24000,
+      "source_sha256": "446ea1b15df19ca99c330465e289acaf94195b0714a561bdb1105d5a6b043e9a",
+      "sha256": "e6331e799e2241b5eb10d8936e1b2be8d2d752a63c91b93420ccb7193b49baca"
+    },
+    {
+      "path": "assets/audio/numbers/63.m4a",
+      "spoken_text": "Sixty-three!",
+      "voice": {
+        "provider": "edge-tts",
+        "version": "7.4.2",
+        "voice": "en-US-AnaNeural",
+        "rate": "-10%",
+        "pitch": "+0Hz",
+        "volume": "+0%"
+      },
+      "source_sample_rate_hz": 24000,
+      "source_sha256": "b24118dfe329522ed4f4f8a2d646cc9bb608682290ba25579225014a87a012a0",
+      "sha256": "ec4d1aa0ea89a675b6e0f8da8b97a9f67a293e0c6517d49c6dd23a0bb13e1f5e"
+    },
+    {
+      "path": "assets/audio/numbers/64.m4a",
+      "spoken_text": "Sixty-four!",
+      "voice": {
+        "provider": "edge-tts",
+        "version": "7.4.2",
+        "voice": "en-US-AnaNeural",
+        "rate": "-10%",
+        "pitch": "+0Hz",
+        "volume": "+0%"
+      },
+      "source_sample_rate_hz": 24000,
+      "source_sha256": "392fe8ab7377e29fd6f32c9af3e73806817d2ce8e7e478684f10641256bf04e9",
+      "sha256": "3d7fea279f60c2c3df631f690d29cce9f4f2daebb085f293d89088d9cf42f217"
+    },
+    {
+      "path": "assets/audio/numbers/65.m4a",
+      "spoken_text": "Sixty-five!",
+      "voice": {
+        "provider": "edge-tts",
+        "version": "7.4.2",
+        "voice": "en-US-AnaNeural",
+        "rate": "-10%",
+        "pitch": "+0Hz",
+        "volume": "+0%"
+      },
+      "source_sample_rate_hz": 24000,
+      "source_sha256": "1168ab0349f4277cef35e3b97cc0c580f0be1fe4919a499b776a23374ea9d42f",
+      "sha256": "7953dfc2336ca08f37c0878b1b33fb64519ea979cc0733830dba240303fa8d81"
+    },
+    {
+      "path": "assets/audio/numbers/66.m4a",
+      "spoken_text": "Sixty-six!",
+      "voice": {
+        "provider": "edge-tts",
+        "version": "7.4.2",
+        "voice": "en-US-AnaNeural",
+        "rate": "-10%",
+        "pitch": "+0Hz",
+        "volume": "+0%"
+      },
+      "source_sample_rate_hz": 24000,
+      "source_sha256": "d2cf438e88c69bd1e7a574cf147f7037ff669f87166f97b736146e1c10945ee0",
+      "sha256": "956e2f6410202948fafaced4adf6f05ffd453471d93f111e9ffd6eacc17397a5"
+    },
+    {
+      "path": "assets/audio/numbers/67.m4a",
+      "spoken_text": "Sixty-seven!",
+      "voice": {
+        "provider": "edge-tts",
+        "version": "7.4.2",
+        "voice": "en-US-AnaNeural",
+        "rate": "-10%",
+        "pitch": "+0Hz",
+        "volume": "+0%"
+      },
+      "source_sample_rate_hz": 24000,
+      "source_sha256": "390eea28bc2413e45b189314026b9c0b9f848585c90b0892d605dd361ce5c658",
+      "sha256": "18c96c4bcd557385bc62535ff21548aea605ad8db03886f22bdea33791efcaf9"
+    },
+    {
+      "path": "assets/audio/numbers/68.m4a",
+      "spoken_text": "Sixty-eight!",
+      "voice": {
+        "provider": "edge-tts",
+        "version": "7.4.2",
+        "voice": "en-US-AnaNeural",
+        "rate": "-10%",
+        "pitch": "+0Hz",
+        "volume": "+0%"
+      },
+      "source_sample_rate_hz": 24000,
+      "source_sha256": "5a3b4ed65618d346811dedc8e24223bb3ce1f8769a60a7089951fc07d589b28b",
+      "sha256": "f13895372b5becc4bb9f0378ec3363ade8ece4fd827ea971c5485e7efdc9d89a"
+    },
+    {
+      "path": "assets/audio/numbers/69.m4a",
+      "spoken_text": "Sixty-nine!",
+      "voice": {
+        "provider": "edge-tts",
+        "version": "7.4.2",
+        "voice": "en-US-AnaNeural",
+        "rate": "-10%",
+        "pitch": "+0Hz",
+        "volume": "+0%"
+      },
+      "source_sample_rate_hz": 24000,
+      "source_sha256": "20839088d22261a7851d18ec8121eb41c5047dfb5deb89066da7e521f0184f5f",
+      "sha256": "300bd5cac94434d1159155dd3c201b12d223cd9ca6f7b0fc58a9de7a8f3e9ba1"
+    },
+    {
+      "path": "assets/audio/numbers/70.m4a",
+      "spoken_text": "Seventy!",
+      "voice": {
+        "provider": "edge-tts",
+        "version": "7.4.2",
+        "voice": "en-US-AnaNeural",
+        "rate": "-10%",
+        "pitch": "+0Hz",
+        "volume": "+0%"
+      },
+      "source_sample_rate_hz": 24000,
+      "source_sha256": "6c0ac5baa34b7bbbbe028fef8cbfe43d4b5b115dab62a8641032afa7e9d60ae6",
+      "sha256": "b861edb5f29f44fc8d201e7a05fced5d4dd2bcba73970e2e71022c4a870d06ab"
+    },
+    {
+      "path": "assets/audio/numbers/71.m4a",
+      "spoken_text": "Seventy-one!",
+      "voice": {
+        "provider": "edge-tts",
+        "version": "7.4.2",
+        "voice": "en-US-AnaNeural",
+        "rate": "-10%",
+        "pitch": "+0Hz",
+        "volume": "+0%"
+      },
+      "source_sample_rate_hz": 24000,
+      "source_sha256": "dfa6c80a6d4ed530485fddce030a368c4b1c0a6f0b4f6af3babe874a65f073cc",
+      "sha256": "ab503e0543472d5bd27af0907a338b2c802a58dcd3a585a3510e19a98fd9a48d"
+    },
+    {
+      "path": "assets/audio/numbers/72.m4a",
+      "spoken_text": "Seventy-two!",
+      "voice": {
+        "provider": "edge-tts",
+        "version": "7.4.2",
+        "voice": "en-US-AnaNeural",
+        "rate": "-10%",
+        "pitch": "+0Hz",
+        "volume": "+0%"
+      },
+      "source_sample_rate_hz": 24000,
+      "source_sha256": "2e3fc45fa927b64a1eac25c0de63102143fcdadbc568556a0780430e9742d11b",
+      "sha256": "dc43c3d89e9dc48ec945cc3c23c30441bc61b7f852bedd0731f5b7ec78cac826"
+    },
+    {
+      "path": "assets/audio/numbers/73.m4a",
+      "spoken_text": "Seventy-three!",
+      "voice": {
+        "provider": "edge-tts",
+        "version": "7.4.2",
+        "voice": "en-US-AnaNeural",
+        "rate": "-10%",
+        "pitch": "+0Hz",
+        "volume": "+0%"
+      },
+      "source_sample_rate_hz": 24000,
+      "source_sha256": "0d8eb51703f1e917661330caef79e2d7a21841e512b16e92500c056553651da9",
+      "sha256": "141129c64468e14617e9d1c0972f4c05ac3b4bbfd7a61a42ead507bfd8449848"
+    },
+    {
+      "path": "assets/audio/numbers/74.m4a",
+      "spoken_text": "Seventy-four!",
+      "voice": {
+        "provider": "edge-tts",
+        "version": "7.4.2",
+        "voice": "en-US-AnaNeural",
+        "rate": "-10%",
+        "pitch": "+0Hz",
+        "volume": "+0%"
+      },
+      "source_sample_rate_hz": 24000,
+      "source_sha256": "6b7558420299d5e06024a5f04d730748a4ef32ed853d87dcf0737f89bc3d4e0a",
+      "sha256": "eee1791ce50b4b0c88ccd46662bef468a124a88f71d39a9d48234fe441228342"
+    },
+    {
+      "path": "assets/audio/numbers/75.m4a",
+      "spoken_text": "Seventy-five!",
+      "voice": {
+        "provider": "edge-tts",
+        "version": "7.4.2",
+        "voice": "en-US-AnaNeural",
+        "rate": "-10%",
+        "pitch": "+0Hz",
+        "volume": "+0%"
+      },
+      "source_sample_rate_hz": 24000,
+      "source_sha256": "9e11d62727a05ca7b3e072113263eaf6b7156bb0dd1e2181b25056d689314e60",
+      "sha256": "72071991d11ac0d01fbb841aeb09b97ab228591427fc9fe8a985945d60220083"
+    },
+    {
+      "path": "assets/audio/numbers/76.m4a",
+      "spoken_text": "Seventy-six!",
+      "voice": {
+        "provider": "edge-tts",
+        "version": "7.4.2",
+        "voice": "en-US-AnaNeural",
+        "rate": "-10%",
+        "pitch": "+0Hz",
+        "volume": "+0%"
+      },
+      "source_sample_rate_hz": 24000,
+      "source_sha256": "3eb44ebacf9ec55435bb5ce8028844e7f3bd566a4d7c0ece7763e7bb504fb8ef",
+      "sha256": "059c74a00773d3431a4f822520c18b4fc256305837e36e63d2df52f74ec167e4"
+    },
+    {
+      "path": "assets/audio/numbers/77.m4a",
+      "spoken_text": "Seventy-seven!",
+      "voice": {
+        "provider": "edge-tts",
+        "version": "7.4.2",
+        "voice": "en-US-AnaNeural",
+        "rate": "-10%",
+        "pitch": "+0Hz",
+        "volume": "+0%"
+      },
+      "source_sample_rate_hz": 24000,
+      "source_sha256": "874ff7156c250b190abe75e6a21b894535f8d043e7ed67a9e661515daaf59570",
+      "sha256": "5ddbf72abf4d399dda92ae79f77947266e8bfb2277fe2b96902ad81f7272986a"
+    },
+    {
+      "path": "assets/audio/numbers/78.m4a",
+      "spoken_text": "Seventy-eight!",
+      "voice": {
+        "provider": "edge-tts",
+        "version": "7.4.2",
+        "voice": "en-US-AnaNeural",
+        "rate": "-10%",
+        "pitch": "+0Hz",
+        "volume": "+0%"
+      },
+      "source_sample_rate_hz": 24000,
+      "source_sha256": "18ae2c44a2b77d1d7101ce523458c683056f019e8dd9010b81ecab368d0b3588",
+      "sha256": "90450c27415a62bfe88e7fe6c7d81f799b5026cab5180c978442517925039be6"
+    },
+    {
+      "path": "assets/audio/numbers/79.m4a",
+      "spoken_text": "Seventy-nine!",
+      "voice": {
+        "provider": "edge-tts",
+        "version": "7.4.2",
+        "voice": "en-US-AnaNeural",
+        "rate": "-10%",
+        "pitch": "+0Hz",
+        "volume": "+0%"
+      },
+      "source_sample_rate_hz": 24000,
+      "source_sha256": "65d5a963174bd29a4355449420a074f90d40aff2be46705d68d6d00bbb93cdf4",
+      "sha256": "ae84a4dcda8fc624d034918ac0751e51abff79ffb370885e138f735d2b482226"
+    },
+    {
+      "path": "assets/audio/numbers/80.m4a",
+      "spoken_text": "Eighty!",
+      "voice": {
+        "provider": "edge-tts",
+        "version": "7.4.2",
+        "voice": "en-US-AnaNeural",
+        "rate": "-10%",
+        "pitch": "+0Hz",
+        "volume": "+0%"
+      },
+      "source_sample_rate_hz": 24000,
+      "source_sha256": "5a40eddf6e8fdb30248ac9e4bd76ab83c6f166ed212acff12c197a457b22e3e3",
+      "sha256": "925c84ae5e5f8c7359a083a3911109724350d690e5dffbfe4c29f191fa88cd9a"
+    },
+    {
+      "path": "assets/audio/numbers/81.m4a",
+      "spoken_text": "Eighty-one!",
+      "voice": {
+        "provider": "edge-tts",
+        "version": "7.4.2",
+        "voice": "en-US-AnaNeural",
+        "rate": "-10%",
+        "pitch": "+0Hz",
+        "volume": "+0%"
+      },
+      "source_sample_rate_hz": 24000,
+      "source_sha256": "85a76a4538127d75ae4c7f623a63c6e43c8f6dcd4e153e6f4b5c172305069d8b",
+      "sha256": "3d1995118e10abf4c3465b0134f3cc89e4c8bbd0a8110d04a640faefa43cf130"
+    },
+    {
+      "path": "assets/audio/numbers/82.m4a",
+      "spoken_text": "Eighty-two!",
+      "voice": {
+        "provider": "edge-tts",
+        "version": "7.4.2",
+        "voice": "en-US-AnaNeural",
+        "rate": "-10%",
+        "pitch": "+0Hz",
+        "volume": "+0%"
+      },
+      "source_sample_rate_hz": 24000,
+      "source_sha256": "62c4ae8203f608485a3843bb8bc70d4ae1b883297ff3b67926ff45147376d0f3",
+      "sha256": "56e28a64050ba192f0e13ea0e5b4a91a08bf35477360cf4b4c112217bd0384cc"
+    },
+    {
+      "path": "assets/audio/numbers/83.m4a",
+      "spoken_text": "Eighty-three!",
+      "voice": {
+        "provider": "edge-tts",
+        "version": "7.4.2",
+        "voice": "en-US-AnaNeural",
+        "rate": "-10%",
+        "pitch": "+0Hz",
+        "volume": "+0%"
+      },
+      "source_sample_rate_hz": 24000,
+      "source_sha256": "bea5f48c106b76f12bf609a0e82bc99070218ed406322dd49da38ec13d7d2c43",
+      "sha256": "5f87cc530ffc729098622764e93276ad8c9c6a9768125a82942910e75cbd561f"
+    },
+    {
+      "path": "assets/audio/numbers/84.m4a",
+      "spoken_text": "Eighty-four!",
+      "voice": {
+        "provider": "edge-tts",
+        "version": "7.4.2",
+        "voice": "en-US-AnaNeural",
+        "rate": "-10%",
+        "pitch": "+0Hz",
+        "volume": "+0%"
+      },
+      "source_sample_rate_hz": 24000,
+      "source_sha256": "3db5dfb626f59143d1093e975b98cbb6eeca3386a615d0fa2199f2e3c7b62438",
+      "sha256": "0ac0a13fc39d282e2ddc47bdd96c80b4a23ee19de77d8b606ab41a31a9b362af"
+    },
+    {
+      "path": "assets/audio/numbers/85.m4a",
+      "spoken_text": "Eighty-five!",
+      "voice": {
+        "provider": "edge-tts",
+        "version": "7.4.2",
+        "voice": "en-US-AnaNeural",
+        "rate": "-10%",
+        "pitch": "+0Hz",
+        "volume": "+0%"
+      },
+      "source_sample_rate_hz": 24000,
+      "source_sha256": "5a721743c674f580a62976ec525763501128593f784ff069e00418c845b83cd9",
+      "sha256": "e761509e505ada15843fcb8e10635d53d04f44ab232705c8daacfa75adae896f"
+    },
+    {
+      "path": "assets/audio/numbers/86.m4a",
+      "spoken_text": "Eighty-six!",
+      "voice": {
+        "provider": "edge-tts",
+        "version": "7.4.2",
+        "voice": "en-US-AnaNeural",
+        "rate": "-10%",
+        "pitch": "+0Hz",
+        "volume": "+0%"
+      },
+      "source_sample_rate_hz": 24000,
+      "source_sha256": "061074dcc9950f9f18e3e9c42761f0c40ce4228bd37be01183578d56df3e4b8f",
+      "sha256": "f08640c43c95823c03abc20fb2c8ee08c667b1329c87c2402500302051e63f48"
+    },
+    {
+      "path": "assets/audio/numbers/87.m4a",
+      "spoken_text": "Eighty-seven!",
+      "voice": {
+        "provider": "edge-tts",
+        "version": "7.4.2",
+        "voice": "en-US-AnaNeural",
+        "rate": "-10%",
+        "pitch": "+0Hz",
+        "volume": "+0%"
+      },
+      "source_sample_rate_hz": 24000,
+      "source_sha256": "fc23d8b43cddda31c7d981aa7eab350d0451df8dc3634a7ac2cea25d131d78bd",
+      "sha256": "59c3e8405f5347ded07c5154cbdce9b00cc076ba0aa42e37ce77aff91f4a5cad"
+    },
+    {
+      "path": "assets/audio/numbers/88.m4a",
+      "spoken_text": "Eighty-eight!",
+      "voice": {
+        "provider": "edge-tts",
+        "version": "7.4.2",
+        "voice": "en-US-AnaNeural",
+        "rate": "-10%",
+        "pitch": "+0Hz",
+        "volume": "+0%"
+      },
+      "source_sample_rate_hz": 24000,
+      "source_sha256": "e88badcd2551a511077d66654ea632dbf89f6f98fed4f2b9372dc2baaec3db03",
+      "sha256": "ac3fe2aabd7e64cb56668207a6b980caccc13e70749a4e79bc904c087b447556"
+    },
+    {
+      "path": "assets/audio/numbers/89.m4a",
+      "spoken_text": "Eighty-nine!",
+      "voice": {
+        "provider": "edge-tts",
+        "version": "7.4.2",
+        "voice": "en-US-AnaNeural",
+        "rate": "-10%",
+        "pitch": "+0Hz",
+        "volume": "+0%"
+      },
+      "source_sample_rate_hz": 24000,
+      "source_sha256": "24f087002d4eb9ca082705c60af361f15e7f8e1107d59c8ff65feb6f5f13c834",
+      "sha256": "1642679d4cbc90f9ee459d18c3ecbb38dcacb87ee02648548dd974f7e019e404"
+    },
+    {
+      "path": "assets/audio/numbers/90.m4a",
+      "spoken_text": "Ninety!",
+      "voice": {
+        "provider": "edge-tts",
+        "version": "7.4.2",
+        "voice": "en-US-AnaNeural",
+        "rate": "-10%",
+        "pitch": "+0Hz",
+        "volume": "+0%"
+      },
+      "source_sample_rate_hz": 24000,
+      "source_sha256": "2575596ad847d7a83aec66546933d1e65129cf470e69fc96d74bf9ac48a59e21",
+      "sha256": "ffb4a1b3c0121e0d10266e37938a528d903c6fb4897c1af5b1e51a1403db49aa"
+    },
+    {
+      "path": "assets/audio/numbers/91.m4a",
+      "spoken_text": "Ninety-one!",
+      "voice": {
+        "provider": "edge-tts",
+        "version": "7.4.2",
+        "voice": "en-US-AnaNeural",
+        "rate": "-10%",
+        "pitch": "+0Hz",
+        "volume": "+0%"
+      },
+      "source_sample_rate_hz": 24000,
+      "source_sha256": "71d0ea02360062c34bcc87a5ff630fb30e4c439f639ecb4a65732f8c30153a67",
+      "sha256": "d88df549d4cff8ef1e12dc86c1390918de5e76b1c049ce73608bfdd58773628c"
+    },
+    {
+      "path": "assets/audio/numbers/92.m4a",
+      "spoken_text": "Ninety-two!",
+      "voice": {
+        "provider": "edge-tts",
+        "version": "7.4.2",
+        "voice": "en-US-AnaNeural",
+        "rate": "-10%",
+        "pitch": "+0Hz",
+        "volume": "+0%"
+      },
+      "source_sample_rate_hz": 24000,
+      "source_sha256": "e85812863e2c894547575896d7d2c1db82b0ec45a386d23b77068a9046af0ec3",
+      "sha256": "d9c1743392e329b035d770abe183993eaee4b6518ac7349f56e74cd0dbf122bd"
+    },
+    {
+      "path": "assets/audio/numbers/93.m4a",
+      "spoken_text": "Ninety-three!",
+      "voice": {
+        "provider": "edge-tts",
+        "version": "7.4.2",
+        "voice": "en-US-AnaNeural",
+        "rate": "-10%",
+        "pitch": "+0Hz",
+        "volume": "+0%"
+      },
+      "source_sample_rate_hz": 24000,
+      "source_sha256": "c2c9624634b4cae3a625427c0ac1ba870aaa6bd32cf96a498bdee05eb6ea8f4c",
+      "sha256": "d24ce0ddaed48419101f025dd36d9fc9706aa936de190f925eb662cae30fa5b1"
+    },
+    {
+      "path": "assets/audio/numbers/94.m4a",
+      "spoken_text": "Ninety-four!",
+      "voice": {
+        "provider": "edge-tts",
+        "version": "7.4.2",
+        "voice": "en-US-AnaNeural",
+        "rate": "-10%",
+        "pitch": "+0Hz",
+        "volume": "+0%"
+      },
+      "source_sample_rate_hz": 24000,
+      "source_sha256": "8617414f98599ec339cfd8e6cb2050c6ef65a0ea69c86d27ee857a6e0a41dee4",
+      "sha256": "fa50ac57248adeb28aef65dc6a5045ab2c5e9bc300d52c28452a8490ff841b28"
+    },
+    {
+      "path": "assets/audio/numbers/95.m4a",
+      "spoken_text": "Ninety-five!",
+      "voice": {
+        "provider": "edge-tts",
+        "version": "7.4.2",
+        "voice": "en-US-AnaNeural",
+        "rate": "-10%",
+        "pitch": "+0Hz",
+        "volume": "+0%"
+      },
+      "source_sample_rate_hz": 24000,
+      "source_sha256": "1199bb41b676ce26f4e54e7e221c1b78e7e279a07e28e9204107bea6b082a1a2",
+      "sha256": "70c037b52c7e35499e62a9125ff1e1199359b4ec6c3b761e1115612cb5062920"
+    },
+    {
+      "path": "assets/audio/numbers/96.m4a",
+      "spoken_text": "Ninety-six!",
+      "voice": {
+        "provider": "edge-tts",
+        "version": "7.4.2",
+        "voice": "en-US-AnaNeural",
+        "rate": "-10%",
+        "pitch": "+0Hz",
+        "volume": "+0%"
+      },
+      "source_sample_rate_hz": 24000,
+      "source_sha256": "0162599dcaecd6419d8be0bc7d2a6344f91aec068f387c775eb675608f6baeec",
+      "sha256": "8958fde10e522372d989996cf8d2b4646f8c6f3626bec30c517065e209ef6a3e"
+    },
+    {
+      "path": "assets/audio/numbers/97.m4a",
+      "spoken_text": "Ninety-seven!",
+      "voice": {
+        "provider": "edge-tts",
+        "version": "7.4.2",
+        "voice": "en-US-AnaNeural",
+        "rate": "-10%",
+        "pitch": "+0Hz",
+        "volume": "+0%"
+      },
+      "source_sample_rate_hz": 24000,
+      "source_sha256": "12fe7fcfa0bfd168dfea83aef2be778c6fcb7ac5c4f19b7aeb04b162a4899101",
+      "sha256": "f085ce7b8d884a7df3b7705510df5c349c27043e28ef98239218abef43d7dd7b"
+    },
+    {
+      "path": "assets/audio/numbers/98.m4a",
+      "spoken_text": "Ninety-eight!",
+      "voice": {
+        "provider": "edge-tts",
+        "version": "7.4.2",
+        "voice": "en-US-AnaNeural",
+        "rate": "-10%",
+        "pitch": "+0Hz",
+        "volume": "+0%"
+      },
+      "source_sample_rate_hz": 24000,
+      "source_sha256": "c97aceca68c41be1d63e07427c5b198e58e0cd3eaf8c9576917f8670ce55bc20",
+      "sha256": "e26dadacad571de06dbd2879a5d7144a317d82fa7cef426b67a8b6e277a45d4d"
+    },
+    {
+      "path": "assets/audio/numbers/99.m4a",
+      "spoken_text": "Ninety-nine!",
+      "voice": {
+        "provider": "edge-tts",
+        "version": "7.4.2",
+        "voice": "en-US-AnaNeural",
+        "rate": "-10%",
+        "pitch": "+0Hz",
+        "volume": "+0%"
+      },
+      "source_sample_rate_hz": 24000,
+      "source_sha256": "e625b9c925697af469047e545128006fd2ce180e6e09ed11b6223a82baf6656b",
+      "sha256": "15cc8d2ab4eff4c5aab494bb462b439ad2e51443e9834bc7c209adfbbcd8a8be"
+    },
+    {
+      "path": "assets/audio/numbers/100.m4a",
+      "spoken_text": "One hundred!",
+      "voice": {
+        "provider": "edge-tts",
+        "version": "7.4.2",
+        "voice": "en-US-AnaNeural",
+        "rate": "-10%",
+        "pitch": "+0Hz",
+        "volume": "+0%"
+      },
+      "source_sample_rate_hz": 24000,
+      "source_sha256": "1655a1893c3c07527c526748155039a9b3e0ee0051f0167e6f5b8426bcca0252",
+      "sha256": "939ca341293376b6b4c4020fcc253520a02775caff927aba24570db13be939c6"
+    },
+    {
+      "path": "assets/audio/words/up.m4a",
+      "spoken_text": "Going up!",
+      "voice": {
+        "provider": "edge-tts",
+        "version": "7.4.2",
+        "voice": "en-US-AnaNeural",
+        "rate": "-10%",
+        "pitch": "+0Hz",
+        "volume": "+0%"
+      },
+      "source_sample_rate_hz": 24000,
+      "source_sha256": "b6b8b6a3307302811a32cb4745ab15edbedfeb1ae3babac78d9c7271c0cf16a9",
+      "sha256": "0d4a8b3227c206c307b87da32e25daff0f76174411a25bc45a234787598c48d5"
+    },
+    {
+      "path": "assets/audio/words/down.m4a",
+      "spoken_text": "Going down!",
+      "voice": {
+        "provider": "edge-tts",
+        "version": "7.4.2",
+        "voice": "en-US-AnaNeural",
+        "rate": "-10%",
+        "pitch": "+0Hz",
+        "volume": "+0%"
+      },
+      "source_sample_rate_hz": 24000,
+      "source_sha256": "8709baf5928d5c2bbe492a5afc23309a6d55cf2705e965c02667a0ea28272df1",
+      "sha256": "5cce9c92ac3e73a95a4a314c725a4c38f6120f215d94571730bf2fbc5e0bb6ab"
+    },
+    {
+      "path": "assets/audio/words/open.m4a",
+      "spoken_text": "Let's open the door!",
+      "voice": {
+        "provider": "edge-tts",
+        "version": "7.4.2",
+        "voice": "en-US-AnaNeural",
+        "rate": "-10%",
+        "pitch": "+0Hz",
+        "volume": "+0%"
+      },
+      "source_sample_rate_hz": 24000,
+      "source_sha256": "65925a7b5e40896b5dc8badc4a3f586bc617e0a58e95fba722b9ff03199886de",
+      "sha256": "eb00edb9a5c79c68c953bf0f3cda7d1ded19cbf16674d1e15f7eefcb726a97bb"
+    },
+    {
+      "path": "assets/audio/words/quest-prefix.m4a",
+      "spoken_text": "Let's go to floor",
+      "voice": {
+        "provider": "edge-tts",
+        "version": "7.4.2",
+        "voice": "en-US-AnaNeural",
+        "rate": "-10%",
+        "pitch": "+0Hz",
+        "volume": "+0%"
+      },
+      "source_sample_rate_hz": 24000,
+      "source_sha256": "7a7640d603a82510e6d22d0c8589f6bec75f2be8acd73dc257f7c1c6ab088654",
+      "sha256": "d85ffc229ecde5516e04e357e629ff1414aefc5c3dab521cefa083027d3bc051"
+    },
+    {
+      "path": "assets/audio/words/bear.m4a",
+      "spoken_text": "Hello, Bear!",
+      "voice": {
+        "provider": "edge-tts",
+        "version": "7.4.2",
+        "voice": "en-US-AnaNeural",
+        "rate": "-10%",
+        "pitch": "+0Hz",
+        "volume": "+0%"
+      },
+      "source_sample_rate_hz": 24000,
+      "source_sha256": "38c14d5db35742a2dfa2c8f30b2e7041b760f153ca982273d1c7222ea3944143",
+      "sha256": "ea7b95964b255564e30d8b3a4f0ce97748d5020122aba0bbc37516c00159b85e"
+    },
+    {
+      "path": "assets/audio/words/rabbit.m4a",
+      "spoken_text": "Hello, Bunny!",
+      "voice": {
+        "provider": "edge-tts",
+        "version": "7.4.2",
+        "voice": "en-US-AnaNeural",
+        "rate": "-10%",
+        "pitch": "+0Hz",
+        "volume": "+0%"
+      },
+      "source_sample_rate_hz": 24000,
+      "source_sha256": "332ef311ec001d2fc1be22f2c76e0e090a8ca2875736a52c4989a495f11248f3",
+      "sha256": "0b1d4feb63d24f3fad3abb1ef66755e34e74222f41d4bb500bd18ce1c0afc02e"
+    },
+    {
+      "path": "assets/audio/words/frog.m4a",
+      "spoken_text": "Hello, Frog!",
+      "voice": {
+        "provider": "edge-tts",
+        "version": "7.4.2",
+        "voice": "en-US-AnaNeural",
+        "rate": "-10%",
+        "pitch": "+0Hz",
+        "volume": "+0%"
+      },
+      "source_sample_rate_hz": 24000,
+      "source_sha256": "5bb1a73aa8d5aa5962b29aef106102d4f3a49edb13f2c79cd1aeb9747d1f376b",
+      "sha256": "3e3e2e93b3d60fc6a2c4f1826750b8481475cce17ada721fc7bb504847108cf0"
+    },
+    {
+      "path": "assets/audio/words/fox.m4a",
+      "spoken_text": "Hello, Fox!",
+      "voice": {
+        "provider": "edge-tts",
+        "version": "7.4.2",
+        "voice": "en-US-AnaNeural",
+        "rate": "-10%",
+        "pitch": "+0Hz",
+        "volume": "+0%"
+      },
+      "source_sample_rate_hz": 24000,
+      "source_sha256": "87ab2be70744b4588ee2cd429fd553fa51e4eae8320700414a3b21f3bc96feea",
+      "sha256": "5235ee7dfedfefcb34b7adc3773738af9631f306c26fb1fb2648e01768b0b824"
+    },
+    {
+      "path": "assets/audio/words/panda.m4a",
+      "spoken_text": "Hello, Panda!",
+      "voice": {
+        "provider": "edge-tts",
+        "version": "7.4.2",
+        "voice": "en-US-AnaNeural",
+        "rate": "-10%",
+        "pitch": "+0Hz",
+        "volume": "+0%"
+      },
+      "source_sample_rate_hz": 24000,
+      "source_sha256": "38ec1252e588b4f6139b485f4d77945efc2035c836dbeb3d587423400160f105",
+      "sha256": "a0914e5b8f8e45cdb22bbae62a716a6cd510b315e0eb60028e8287c265900b85"
+    },
+    {
+      "path": "assets/audio/words/duck.m4a",
+      "spoken_text": "Hello, Duck!",
+      "voice": {
+        "provider": "edge-tts",
+        "version": "7.4.2",
+        "voice": "en-US-AnaNeural",
+        "rate": "-10%",
+        "pitch": "+0Hz",
+        "volume": "+0%"
+      },
+      "source_sample_rate_hz": 24000,
+      "source_sha256": "6a8a44d5083073a35e8d9ef17636dc18a830462af34f082e83c32f84458cb73a",
+      "sha256": "a2ebe2a9a94ec5fc3f32f30af869d9a74bdb24ce985dab107dde0d2b7ee162af"
+    },
+    {
+      "path": "assets/audio/words/nibble.m4a",
+      "spoken_text": "Munch, munch! Yummy!",
+      "voice": {
+        "provider": "edge-tts",
+        "version": "7.4.2",
+        "voice": "en-US-AnaNeural",
+        "rate": "-10%",
+        "pitch": "+0Hz",
+        "volume": "+0%"
+      },
+      "source_sample_rate_hz": 24000,
+      "source_sha256": "c90c76900384081dd11871cb409bb6550201415b9533bdc8cb0ae61c1518dd8b",
+      "sha256": "1194174a216b733b1e08b34b2857f4beb6f00039884793449188743a528d6098"
+    },
+    {
+      "path": "assets/audio/words/roll.m4a",
+      "spoken_text": "Roll the ball!",
+      "voice": {
+        "provider": "edge-tts",
+        "version": "7.4.2",
+        "voice": "en-US-AnaNeural",
+        "rate": "-10%",
+        "pitch": "+0Hz",
+        "volume": "+0%"
+      },
+      "source_sample_rate_hz": 24000,
+      "source_sha256": "6866c18b6c1b0096c150eca07a97b974168430f73772ca95044da26c60b584e6",
+      "sha256": "5947eb6d2928a20ee78becee171379389eb1c8b15c884ea70cb98b5e98f879ee"
+    },
+    {
+      "path": "assets/audio/words/blow.m4a",
+      "spoken_text": "Blow big bubbles!",
+      "voice": {
+        "provider": "edge-tts",
+        "version": "7.4.2",
+        "voice": "en-US-AnaNeural",
+        "rate": "-10%",
+        "pitch": "+0Hz",
+        "volume": "+0%"
+      },
+      "source_sample_rate_hz": 24000,
+      "source_sha256": "c7e0c0e6a7cbc2fd4bcd1492611a0bb7743f2a524e2ba77bca7afd5f33c52fda",
+      "sha256": "d32f10942cb2bd0b58cb69b01d6a1dba1f0627b57022c1440f00b29ce79de08a"
+    },
+    {
+      "path": "assets/audio/words/catch.m4a",
+      "spoken_text": "Catch the ball!",
+      "voice": {
+        "provider": "edge-tts",
+        "version": "7.4.2",
+        "voice": "en-US-AnaNeural",
+        "rate": "-10%",
+        "pitch": "+0Hz",
+        "volume": "+0%"
+      },
+      "source_sample_rate_hz": 24000,
+      "source_sha256": "22470f86dd97dadb9b503299a183684b60a1f2dc0e9d583a45f96330f8f55832",
+      "sha256": "e65f5d8ce011b29ad692490f81d9fabda293d3a05cbe458bb9fb3e826484bdfd"
+    },
+    {
+      "path": "assets/audio/words/ring.m4a",
+      "spoken_text": "Ring the bell!",
+      "voice": {
+        "provider": "edge-tts",
+        "version": "7.4.2",
+        "voice": "en-US-AnaNeural",
+        "rate": "-10%",
+        "pitch": "+0Hz",
+        "volume": "+0%"
+      },
+      "source_sample_rate_hz": 24000,
+      "source_sha256": "569d67411f236303e026a61b8255a5f3cfe0a436ca3638da20f1b7ea4a438ca6",
+      "sha256": "61fc7ee40776c88b62e568a5b31182d124267e082f3af701f2d931660dcd8fc2"
+    },
+    {
+      "path": "assets/audio/words/sing.m4a",
+      "spoken_text": "Tweet, tweet, tweet!",
+      "voice": {
+        "provider": "edge-tts",
+        "version": "7.4.2",
+        "voice": "en-US-AnaNeural",
+        "rate": "-10%",
+        "pitch": "+0Hz",
+        "volume": "+0%"
+      },
+      "source_sample_rate_hz": 24000,
+      "source_sha256": "d520bf282959fb4e3062d24fae90db1b2527a218957ae2b3d48104871d9f276e",
+      "sha256": "9c2f3d64f1c8ee687bc8e98f13ed959c7ff1c47f08bc9ed2b6ac40e260f6f1a2"
+    },
+    {
+      "path": "assets/audio/words/splash.m4a",
+      "spoken_text": "Splish, splash!",
+      "voice": {
+        "provider": "edge-tts",
+        "version": "7.4.2",
+        "voice": "en-US-AnaNeural",
+        "rate": "-10%",
+        "pitch": "+0Hz",
+        "volume": "+0%"
+      },
+      "source_sample_rate_hz": 24000,
+      "source_sha256": "02feb09340035c187e979da190ee7d9d88405cd10c533a2942717f3c6b9d81e0",
+      "sha256": "8478d47df0c25272214501665dc1375cfbf9fd1ba9ba131235419c7022bc4461"
+    },
+    {
+      "path": "assets/audio/words/look.m4a",
+      "spoken_text": "Twinkle, twinkle!",
+      "voice": {
+        "provider": "edge-tts",
+        "version": "7.4.2",
+        "voice": "en-US-AnaNeural",
+        "rate": "-10%",
+        "pitch": "+0Hz",
+        "volume": "+0%"
+      },
+      "source_sample_rate_hz": 24000,
+      "source_sha256": "2ece647110feec708e40b7bf631c0f02ed59849a4ece5085a9d4a6f6cd7bbe23",
+      "sha256": "0f7f9cc93ee110b6f69f38e5795b7d973e9a1bd9ea77755ee0b33aeaecf1a1e9"
+    },
+    {
+      "path": "assets/audio/words/grow.m4a",
+      "spoken_text": "Grow, little flowers!",
+      "voice": {
+        "provider": "edge-tts",
+        "version": "7.4.2",
+        "voice": "en-US-AnaNeural",
+        "rate": "-10%",
+        "pitch": "+0Hz",
+        "volume": "+0%"
+      },
+      "source_sample_rate_hz": 24000,
+      "source_sha256": "baab83c54d053079ed9360ffb68893538cc3bbcc09b49a9ba1015ae534fa8a82",
+      "sha256": "94efbe905e7fd7955f56ddbbf9d2f404411e7e85d6ad2bda19b14f17233e3c54"
+    },
+    {
+      "path": "assets/audio/words/pop.m4a",
+      "spoken_text": "Pop!",
+      "voice": {
+        "provider": "edge-tts",
+        "version": "7.4.2",
+        "voice": "en-US-AnaNeural",
+        "rate": "-10%",
+        "pitch": "+0Hz",
+        "volume": "+0%"
+      },
+      "source_sample_rate_hz": 24000,
+      "source_sha256": "0fd87f29a25704e6b5a7a4723d39dc4db8939954c46ebfc7debd622ab56b5021",
+      "sha256": "8a3586dcefc3cf839d205b4fa4e42d38a4d6ba9637c8b64edfc53c10fe023b9a"
+    },
+    {
+      "path": "assets/audio/mom/bear-invite.m4a",
+      "spoken_text": "Knock knock! Tap the drum and count with Bear!",
+      "voice": {
+        "provider": "MiniMax",
+        "model": "speech-2.8-hd",
+        "voice_id": "DongXiaoMath20261125",
+        "speed": 0.92,
+        "pitch": 0,
+        "emotion": "happy",
+        "language_boost": "English"
+      },
+      "source_sample_rate_hz": 44100,
+      "source_sha256": "aa03fdadd9e4097db281b5434fc284f738858973c04051b69504f11f7da5064a",
+      "sha256": "66921944f0486d4b1ba9d55ef885386b2bffd84d57d149ee757c782d7f660144"
+    },
+    {
+      "path": "assets/audio/mom/bear-praise.m4a",
+      "spoken_text": "Yay! One, two, three! Great drumming!",
+      "voice": {
+        "provider": "MiniMax",
+        "model": "speech-2.8-hd",
+        "voice_id": "DongXiaoMath20261125",
+        "speed": 0.92,
+        "pitch": 0,
+        "emotion": "happy",
+        "language_boost": "English"
+      },
+      "source_sample_rate_hz": 44100,
+      "source_sha256": "6b70c2cd453c1a3870b73642fbab586831ea7dcb178a8c2ad881ba3a11613bb9",
+      "sha256": "8612598fc4352cd02ecffc4a0c6e55488c19a5b44a89bd43d2c755f76069a5fb"
+    },
+    {
+      "path": "assets/audio/mom/cat-invite.m4a",
+      "spoken_text": "Look, Kitty has a ball! Can you roll it three times?",
+      "voice": {
+        "provider": "MiniMax",
+        "model": "speech-2.8-hd",
+        "voice_id": "DongXiaoMath20261125",
+        "speed": 0.92,
+        "pitch": 0,
+        "emotion": "happy",
+        "language_boost": "English"
+      },
+      "source_sample_rate_hz": 44100,
+      "source_sha256": "0af6ad95869e1be856cf1b4236fdba15c8d73dffba616c6c436de1f91fbef9b5",
+      "sha256": "a225ef6e1733a1e89714b718e8754d5543cb8cd4efbf995405ef5591cb5ce814"
+    },
+    {
+      "path": "assets/audio/mom/cat-praise.m4a",
+      "spoken_text": "Woohoo! You rolled the ball! Great job!",
+      "voice": {
+        "provider": "MiniMax",
+        "model": "speech-2.8-hd",
+        "voice_id": "DongXiaoMath20261125",
+        "speed": 0.92,
+        "pitch": 0,
+        "emotion": "happy",
+        "language_boost": "English"
+      },
+      "source_sample_rate_hz": 44100,
+      "source_sha256": "be537d7de99bebb240023dde8c4211e0c0d10709fd3fcac92b0a75dd33fad748",
+      "sha256": "06b7b0ab78e632e987b9f7b67015b522ca65a5648c5d6c08edededccefca9f33"
+    },
+    {
+      "path": "assets/audio/mom/elephant-invite.m4a",
+      "spoken_text": "Tap the elephant to blow and pop four bubbles!",
+      "voice": {
+        "provider": "MiniMax",
+        "model": "speech-2.8-hd",
+        "voice_id": "DongXiaoMath20261125",
+        "speed": 0.92,
+        "pitch": 0,
+        "emotion": "happy",
+        "language_boost": "English"
+      },
+      "source_sample_rate_hz": 44100,
+      "source_sha256": "abe2bdc28594db9f8e5b5f2b687a9ba46a5b0aa01d9259ca6ea73e4e12308e74",
+      "sha256": "26d61c2064689ba5a581305b837e73c6349b198337aad1805793cc58d64d44d3"
+    },
+    {
+      "path": "assets/audio/mom/elephant-praise.m4a",
+      "spoken_text": "Yay! You popped all the bubbles!",
+      "voice": {
+        "provider": "MiniMax",
+        "model": "speech-2.8-hd",
+        "voice_id": "DongXiaoMath20261125",
+        "speed": 0.92,
+        "pitch": 0,
+        "emotion": "happy",
+        "language_boost": "English"
+      },
+      "source_sample_rate_hz": 44100,
+      "source_sha256": "12e3b5c0f2eca7f6376fe56857aa28246c0a47aaf87ea924ead72e46053b3dc7",
+      "sha256": "05ffb620bd0f558fc8a5bc6f81af0937302a1a77e851579be961ccaa5c61e3c3"
+    },
+    {
+      "path": "assets/audio/mom/dog-invite.m4a",
+      "spoken_text": "Puppy wants to play! Throw the ball three times!",
+      "voice": {
+        "provider": "MiniMax",
+        "model": "speech-2.8-hd",
+        "voice_id": "DongXiaoMath20261125",
+        "speed": 0.92,
+        "pitch": 0,
+        "emotion": "happy",
+        "language_boost": "English"
+      },
+      "source_sample_rate_hz": 44100,
+      "source_sha256": "ccfefbd9e09dd9985b27808ee1a94b6066b9228766987d23148a4c76725faa0d",
+      "sha256": "ec5a2604770203c35b801cca4bcc753ba3ccad8796fb3b8953ae9f2290c5fca4"
+    },
+    {
+      "path": "assets/audio/mom/dog-praise.m4a",
+      "spoken_text": "Good catch, puppy! You did it!",
+      "voice": {
+        "provider": "MiniMax",
+        "model": "speech-2.8-hd",
+        "voice_id": "DongXiaoMath20261125",
+        "speed": 0.92,
+        "pitch": 0,
+        "emotion": "happy",
+        "language_boost": "English"
+      },
+      "source_sample_rate_hz": 44100,
+      "source_sha256": "1cbc7855092e16be616e0e8b1cbe7070e81dc09aaa04034d93700f0d2a09a82f",
+      "sha256": "f91daf74a107ac27685d0b4e9bf0addb7443ad8caceeef83bbdad8730e73582d"
+    },
+    {
+      "path": "assets/audio/mom/squirrel-invite.m4a",
+      "spoken_text": "Ring the golden bell three times with Squirrel!",
+      "voice": {
+        "provider": "MiniMax",
+        "model": "speech-2.8-hd",
+        "voice_id": "DongXiaoMath20261125",
+        "speed": 0.92,
+        "pitch": 0,
+        "emotion": "happy",
+        "language_boost": "English"
+      },
+      "source_sample_rate_hz": 44100,
+      "source_sha256": "9beaaa9842603ac13f8921ca6f6cc658da2a3d0d8745f35c20c54628cdc430e9",
+      "sha256": "19ba07ae24fe4de56d8ec1b58007b36221bab37c666b6914e58d4daa2c84d1ec"
+    },
+    {
+      "path": "assets/audio/mom/squirrel-praise.m4a",
+      "spoken_text": "Ding-dong! Three rings! Wonderful!",
+      "voice": {
+        "provider": "MiniMax",
+        "model": "speech-2.8-hd",
+        "voice_id": "DongXiaoMath20261125",
+        "speed": 0.92,
+        "pitch": 0,
+        "emotion": "happy",
+        "language_boost": "English"
+      },
+      "source_sample_rate_hz": 44100,
+      "source_sha256": "ef8cbf037dc4efa344803e138bad77733be5b68ba6362396efba518eda09b293",
+      "sha256": "bd3e7714a6751632cf912979210a09cf4513c1f7683f702fbac8f5e2a55f0756"
+    },
+    {
+      "path": "assets/audio/mom/bird-invite.m4a",
+      "spoken_text": "Tap three music notes to sing with little Bird!",
+      "voice": {
+        "provider": "MiniMax",
+        "model": "speech-2.8-hd",
+        "voice_id": "DongXiaoMath20261125",
+        "speed": 0.92,
+        "pitch": 0,
+        "emotion": "happy",
+        "language_boost": "English"
+      },
+      "source_sample_rate_hz": 44100,
+      "source_sha256": "770992e37a9253397d31da2135405851f3033a9f61aa74344d896b8dcad0061e",
+      "sha256": "cc4145492cb4146889bba684fd8ddceffb34c2eb9a887f45b5d9c5fb5dc886a0"
+    },
+    {
+      "path": "assets/audio/mom/bird-praise.m4a",
+      "spoken_text": "What a lovely song! Great job!",
+      "voice": {
+        "provider": "MiniMax",
+        "model": "speech-2.8-hd",
+        "voice_id": "DongXiaoMath20261125",
+        "speed": 0.92,
+        "pitch": 0,
+        "emotion": "happy",
+        "language_boost": "English"
+      },
+      "source_sample_rate_hz": 44100,
+      "source_sha256": "23fe0f206e9e07c821782053fb72fa1417af18e098a86058c8f50889529d9c0f",
+      "sha256": "ac14b1d6010882b70c6dcbc7869eab053b2a52d594f0e5cf59cbd03b95a3abbd"
+    },
+    {
+      "path": "assets/audio/mom/fox-invite.m4a",
+      "spoken_text": "Look at the night sky! Can you count five stars?",
+      "voice": {
+        "provider": "MiniMax",
+        "model": "speech-2.8-hd",
+        "voice_id": "DongXiaoMath20261125",
+        "speed": 0.92,
+        "pitch": 0,
+        "emotion": "happy",
+        "language_boost": "English"
+      },
+      "source_sample_rate_hz": 44100,
+      "source_sha256": "4786a404c1f063f99bf49f5478cdef38e8e40bd52558a131e3137a2129507f19",
+      "sha256": "a2285a30e73c0d613ee7fc626a66537d187783887c07af101f091078f2d6501f",
+      "synthesis_text": "Look at the night<#0.10#> sky! <#0.20#>Can you count five stars?"
+    },
+    {
+      "path": "assets/audio/mom/fox-praise.m4a",
+      "spoken_text": "Twinkle, twinkle! Five bright stars! You did it!",
+      "voice": {
+        "provider": "MiniMax",
+        "model": "speech-2.8-hd",
+        "voice_id": "DongXiaoMath20261125",
+        "speed": 0.92,
+        "pitch": 0,
+        "emotion": "happy",
+        "language_boost": "English"
+      },
+      "source_sample_rate_hz": 44100,
+      "source_sha256": "757363133447524752b4c52b55b6310cf4ab19d8965617300248608ed50c642e",
+      "sha256": "a5281dd417b147a35daf1fca6662a65b03ce1376d48950849644769908949f8f"
+    },
+    {
+      "path": "assets/audio/mom/quest-praise.m4a",
+      "spoken_text": "Yay! You found the floor! Great job!",
+      "voice": {
+        "provider": "MiniMax",
+        "model": "speech-2.8-hd",
+        "voice_id": "DongXiaoMath20261125",
+        "speed": 0.92,
+        "pitch": 0,
+        "emotion": "happy",
+        "language_boost": "English"
+      },
+      "source_sample_rate_hz": 44100,
+      "source_sha256": "8bc1662342a3d925797bcc6a52465aee94daa290d5660f32cd44b0d6ca910cf5",
+      "sha256": "a2535bcc3e746c6db6a662c74206577eae38e8b65ca1acddee33170449284139"
+    }
+  ]
+}
