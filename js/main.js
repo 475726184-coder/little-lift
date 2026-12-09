@@ -35,6 +35,7 @@ let litIds = new Set();
 // Motion atlas & video cache
 const atlasCache = new Map();
 const videoSupportCache = new Map();
+let roomHasVideo = false;
 let motionRaf = 0;
 let motionPlaybackId = 0;
 let drumClips = [];
@@ -165,11 +166,21 @@ function stopMotion() {
   const vid = el('roomVideo');
   vid.pause();
   vid.hidden = true;
+  vid.classList.remove('video-react');
+  roomHasVideo = false;
   if (activeDrum) {
     activeDrum.pause();
     activeDrum.hidden = true;
     activeDrum = null;
   }
+}
+
+function pulseRoomVideo() {
+  if (!roomHasVideo) return;
+  const vid = el('roomVideo');
+  vid.classList.remove('video-react');
+  void vid.offsetWidth;
+  vid.classList.add('video-react');
 }
 
 function prepareDrumVideos() {
@@ -275,17 +286,27 @@ function loadFloorScene(floor) {
     bg.src = info.image;
     bg.classList.remove('ambient-breathe');
     neighborBtn.hidden = true;
-    if (info.mode === 'drum') prepareDrumVideos();
-    if (info.motionAtlas) loadAtlas(info.id);
     // Preload room audio clips
     audioEngine.preload(info.inviteAudio, info.actionAudio, info.praiseAudio);
-    // Check optional AI Video file
+    // Load seamless AI loop video if available in manifest.json
     checkRoomVideo(info.video).then(hasVid => {
-      if (currentFloor !== floor || !hasVid) return;
-      const vid = el('roomVideo');
-      vid.src = info.video;
-      vid.hidden = false;
-      vid.play().catch(() => {});
+      if (currentFloor !== floor) return;
+      if (hasVid) {
+        roomHasVideo = true;
+        const vid = el('roomVideo');
+        vid.poster = info.image;
+        vid.muted = true;
+        vid.playsInline = true;
+        vid.loop = true;
+        if (!vid.src.endsWith(info.video)) {
+          vid.src = info.video;
+        }
+        vid.hidden = false;
+        vid.play().catch(() => {});
+      } else {
+        if (info.mode === 'drum') prepareDrumVideos();
+        if (info.motionAtlas) loadAtlas(info.id);
+      }
     });
   } else {
     el('roomTag').textContent = `${info.theme.titleEn} · ${floor}`;
@@ -355,6 +376,11 @@ function openElevatorDoors() {
 
   const info = getFloorInfo(currentFloor);
   if (info.isFeatured) {
+    if (roomHasVideo) {
+      const vid = el('roomVideo');
+      vid.hidden = false;
+      vid.play().catch(() => {});
+    }
     audioEngine.playSequence([info.inviteAudio], 0.08);
     setupFeaturedGame(info);
   } else {
@@ -441,15 +467,18 @@ function handleFeaturedTap(room, spot, btn, idx) {
   const cy = spot.y + spot.h / 2;
 
   // Trigger mode-specific visuals & SFX
+  pulseRoomVideo();
   if (room.mode === 'drum') {
     drumCount = (drumCount % 3) + 1;
-    const v = drumClips[drumCount - 1];
-    if (v) {
-      if (activeDrum) { activeDrum.pause(); activeDrum.hidden = true; }
-      activeDrum = v;
-      v.currentTime = 0;
-      v.hidden = false;
-      v.play().catch(() => {});
+    if (!roomHasVideo) {
+      const v = drumClips[drumCount - 1];
+      if (v) {
+        if (activeDrum) { activeDrum.pause(); activeDrum.hidden = true; }
+        activeDrum = v;
+        v.currentTime = 0;
+        v.hidden = false;
+        v.play().catch(() => {});
+      }
     }
     audioEngine.playSequence(['words/tap.wav', `numbers/${drumCount}`], 0.04);
     spawnNumberPop(cx, cy - 8, drumCount);
@@ -458,7 +487,7 @@ function handleFeaturedTap(room, spot, btn, idx) {
     audioEngine.playPop(stepNum);
     audioEngine.playSequence([`numbers/${stepNum}`], 0.04);
     spawnNumberPop(cx, cy, stepNum);
-    playMotionAtlas(room);
+    if (!roomHasVideo) playMotionAtlas(room);
   } else if (room.mode === 'star-count') {
     btn.classList.add('lit');
     audioEngine.playStar(idx);
@@ -469,13 +498,13 @@ function handleFeaturedTap(room, spot, btn, idx) {
     audioEngine.playSplash();
     spawnWaterDrops(cx, cy - 10);
     spawnNumberPop(cx, cy - 8, stepNum);
-    playMotionAtlas(room);
+    if (!roomHasVideo) playMotionAtlas(room);
     if (stepNum < room.targetCount) audioEngine.playSequence([room.actionAudio], 0.06);
   } else if (room.mode === 'count-items') {
     btn.classList.add('done-item');
     audioEngine.playAnimalSfx('chomp');
     spawnNumberPop(cx, cy, stepNum);
-    playMotionAtlas(room);
+    if (!roomHasVideo) playMotionAtlas(room);
     if (stepNum < room.targetCount) audioEngine.playSequence([room.actionAudio], 0.06);
   } else if (room.mode === 'bird-notes') {
     btn.classList.add('done-item');

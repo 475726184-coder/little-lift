@@ -264,6 +264,15 @@ button:focus-visible {
   pointer-events: none;
 }
 
+#roomVideo {
+  z-index: 2;
+  transition: transform 0.22s ease;
+}
+
+#roomVideo.video-react {
+  animation: videoPop 0.34s ease-out;
+}
+
 #roomBg.ambient-breathe {
   animation: gentleZoom 8s ease-in-out infinite;
 }
@@ -888,6 +897,12 @@ button:focus-visible {
 @keyframes gentleZoom {
   0%, 100% { transform: scale(1); }
   50% { transform: scale(1.018); }
+}
+
+@keyframes videoPop {
+  0% { transform: scale(1); }
+  40% { transform: scale(1.028); }
+  100% { transform: scale(1); }
 }
 
 @keyframes neighborIdle {

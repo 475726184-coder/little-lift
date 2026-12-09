@@ -47,6 +47,10 @@ function warmOfflineAudio() {
     'squirrel-praise', 'bird-invite', 'bird-praise', 'duck-invite', 'duck-pop',
     'fox-invite', 'fox-praise', 'rabbit-invite', 'rabbit-praise', 'quest-praise',
   ].forEach(m => urls.push(`./assets/audio/mom/${m}.m4a`));
+  [
+    'bear', 'panda', 'cat', 'elephant', 'dog',
+    'squirrel', 'bird', 'duck', 'fox', 'rabbit',
+  ].forEach(v => urls.push(`./assets/videos/${v}.mp4`));
 
   let idx = 0;
   function pump() {

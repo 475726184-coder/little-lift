@@ -1,4 +1,4 @@
-const CACHE_NAME = 'little-lift-v3';
+const CACHE_NAME = 'little-lift-v4';
 
 const CORE_ASSETS = [
   './',
@@ -52,6 +52,35 @@ function isAppShellOrManifest(pathname) {
   );
 }
 
+// Serve cached binary media with proper 206 Partial Content for iOS/iPadOS Safari <video> Range requests
+async function respondWithRangeSupport(request, cached) {
+  const rangeHeader = request.headers.get('range');
+  if (!rangeHeader) return cached;
+  const buf = await cached.arrayBuffer();
+  const total = buf.byteLength;
+  const match = /bytes=(\d*)-(\d*)/.exec(rangeHeader);
+  if (!match) return cached;
+  const start = match[1] ? Number(match[1]) : 0;
+  const end = match[2] ? Math.min(Number(match[2]), total - 1) : total - 1;
+  if (start >= total || start > end) {
+    return new Response(null, {
+      status: 416,
+      headers: { 'Content-Range': `bytes */${total}` },
+    });
+  }
+  const slice = buf.slice(start, end + 1);
+  return new Response(slice, {
+    status: 206,
+    statusText: 'Partial Content',
+    headers: {
+      'Content-Type': cached.headers.get('Content-Type') || 'video/mp4',
+      'Content-Range': `bytes ${start}-${end}/${total}`,
+      'Accept-Ranges': 'bytes',
+      'Content-Length': String(slice.byteLength),
+    },
+  });
+}
+
 self.addEventListener('install', event => {
   event.waitUntil(
     caches.open(CACHE_NAME).then(cache => cache.addAll(CORE_ASSETS)).then(() => self.skipWaiting())
@@ -72,7 +101,6 @@ self.addEventListener('fetch', event => {
   if (url.origin !== self.location.origin) return;
 
   if (isAppShellOrManifest(url.pathname)) {
-    // Network-first for HTML/CSS/JS/manifests so PWA updates arrive immediately while still working offline
     event.respondWith(
       fetch(event.request).then(res => {
         if (res && res.status === 200 && res.type === 'basic') {
@@ -85,14 +113,20 @@ self.addEventListener('fetch', event => {
     return;
   }
 
-  // Cache-first for heavy static media (images, audio, videos)
+  // Video & binary media: Range-safe cache lookup using URL key (ignoring Range header during cache match)
+  const isRange = event.request.headers.has('range');
+  const cacheKey = new Request(event.request.url, { method: 'GET' });
+
   event.respondWith(
-    caches.match(event.request).then(cached => {
-      if (cached) return cached;
+    caches.match(cacheKey).then(cached => {
+      if (cached) {
+        return isRange ? respondWithRangeSupport(event.request, cached) : cached;
+      }
       return fetch(event.request).then(res => {
+        // Cache complete 200 responses (not partial 206 chunks)
         if (res && res.status === 200 && res.type === 'basic') {
           const clone = res.clone();
-          caches.open(CACHE_NAME).then(cache => cache.put(event.request, clone));
+          caches.open(CACHE_NAME).then(cache => cache.put(cacheKey, clone));
         }
         return res;
       }).catch(() => cached);

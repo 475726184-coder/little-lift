@@ -1,3 +1,14 @@
 {
-  "videos": []
+  "videos": [
+    "bear.mp4",
+    "panda.mp4",
+    "cat.mp4",
+    "elephant.mp4",
+    "dog.mp4",
+    "squirrel.mp4",
+    "bird.mp4",
+    "duck.mp4",
+    "fox.mp4",
+    "rabbit.mp4"
+  ]
 }
