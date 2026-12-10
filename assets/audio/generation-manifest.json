@@ -1823,7 +1823,7 @@
       "voice": {
         "provider": "MiniMax",
         "model": "speech-2.8-hd",
-        "voice_id": "DongXiaoMath20261125",
+        "voice_label": "custom-family-voice",
         "speed": 0.92,
         "pitch": 0,
         "emotion": "happy",
@@ -1839,7 +1839,7 @@
       "voice": {
         "provider": "MiniMax",
         "model": "speech-2.8-hd",
-        "voice_id": "DongXiaoMath20261125",
+        "voice_label": "custom-family-voice",
         "speed": 0.92,
         "pitch": 0,
         "emotion": "happy",
@@ -1855,7 +1855,7 @@
       "voice": {
         "provider": "MiniMax",
         "model": "speech-2.8-hd",
-        "voice_id": "DongXiaoMath20261125",
+        "voice_label": "custom-family-voice",
         "speed": 0.92,
         "pitch": 0,
         "emotion": "happy",
@@ -1871,7 +1871,7 @@
       "voice": {
         "provider": "MiniMax",
         "model": "speech-2.8-hd",
-        "voice_id": "DongXiaoMath20261125",
+        "voice_label": "custom-family-voice",
         "speed": 0.92,
         "pitch": 0,
         "emotion": "happy",
@@ -1887,7 +1887,7 @@
       "voice": {
         "provider": "MiniMax",
         "model": "speech-2.8-hd",
-        "voice_id": "DongXiaoMath20261125",
+        "voice_label": "custom-family-voice",
         "speed": 0.92,
         "pitch": 0,
         "emotion": "happy",
@@ -1903,7 +1903,7 @@
       "voice": {
         "provider": "MiniMax",
         "model": "speech-2.8-hd",
-        "voice_id": "DongXiaoMath20261125",
+        "voice_label": "custom-family-voice",
         "speed": 0.92,
         "pitch": 0,
         "emotion": "happy",
@@ -1919,7 +1919,7 @@
       "voice": {
         "provider": "MiniMax",
         "model": "speech-2.8-hd",
-        "voice_id": "DongXiaoMath20261125",
+        "voice_label": "custom-family-voice",
         "speed": 0.92,
         "pitch": 0,
         "emotion": "happy",
@@ -1935,7 +1935,7 @@
       "voice": {
         "provider": "MiniMax",
         "model": "speech-2.8-hd",
-        "voice_id": "DongXiaoMath20261125",
+        "voice_label": "custom-family-voice",
         "speed": 0.92,
         "pitch": 0,
         "emotion": "happy",
@@ -1951,7 +1951,7 @@
       "voice": {
         "provider": "MiniMax",
         "model": "speech-2.8-hd",
-        "voice_id": "DongXiaoMath20261125",
+        "voice_label": "custom-family-voice",
         "speed": 0.92,
         "pitch": 0,
         "emotion": "happy",
@@ -1967,7 +1967,7 @@
       "voice": {
         "provider": "MiniMax",
         "model": "speech-2.8-hd",
-        "voice_id": "DongXiaoMath20261125",
+        "voice_label": "custom-family-voice",
         "speed": 0.92,
         "pitch": 0,
         "emotion": "happy",
@@ -1983,7 +1983,7 @@
       "voice": {
         "provider": "MiniMax",
         "model": "speech-2.8-hd",
-        "voice_id": "DongXiaoMath20261125",
+        "voice_label": "custom-family-voice",
         "speed": 0.92,
         "pitch": 0,
         "emotion": "happy",
@@ -1999,7 +1999,7 @@
       "voice": {
         "provider": "MiniMax",
         "model": "speech-2.8-hd",
-        "voice_id": "DongXiaoMath20261125",
+        "voice_label": "custom-family-voice",
         "speed": 0.92,
         "pitch": 0,
         "emotion": "happy",
@@ -2015,7 +2015,7 @@
       "voice": {
         "provider": "MiniMax",
         "model": "speech-2.8-hd",
-        "voice_id": "DongXiaoMath20261125",
+        "voice_label": "custom-family-voice",
         "speed": 0.92,
         "pitch": 0,
         "emotion": "happy",
@@ -2032,7 +2032,7 @@
       "voice": {
         "provider": "MiniMax",
         "model": "speech-2.8-hd",
-        "voice_id": "DongXiaoMath20261125",
+        "voice_label": "custom-family-voice",
         "speed": 0.92,
         "pitch": 0,
         "emotion": "happy",
@@ -2048,7 +2048,7 @@
       "voice": {
         "provider": "MiniMax",
         "model": "speech-2.8-hd",
-        "voice_id": "DongXiaoMath20261125",
+        "voice_label": "custom-family-voice",
         "speed": 0.92,
         "pitch": 0,
         "emotion": "happy",

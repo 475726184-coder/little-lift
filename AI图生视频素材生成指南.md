@@ -32,7 +32,7 @@
 
 ## 三、如何接入到项目
 
-1. 将导出的 `.mp4` 放入 `/Users/zhaowujun/Documents/幼儿英语学习项目/assets/videos/`（例如 `assets/videos/cat.mp4`）。
+1. 将导出的 `.mp4` 放入 `assets/videos/`（例如 `assets/videos/cat.mp4`）。
 2. 打开 `assets/videos/manifest.json`，把已放入的视频文件名填入 `videos` 数组（例如 `{"videos": ["cat.mp4", "duck.mp4"]}`），前端即自动加载对应高清视频并保留可点按的计数热区。
 3. 如希望在离线 PWA 里也能缓存这些视频，只需把文件名加到 `sw.js` 或部署后在平板上打开过对应楼层一次，Service Worker 会自动离线缓存。
 4. **未放视频前也能玩**：当前前端会自动读取 `manifest.json`，未放视频时无缝使用本地高清原画 + 交互粒子/动作层保底。
