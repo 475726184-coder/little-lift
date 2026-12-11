@@ -1,0 +1,208 @@
+{
+  "date": "2026-12-10",
+  "voice": {
+    "provider": "edge-tts",
+    "voice": "en-US-AnaNeural",
+    "rate": "-10%"
+  },
+  "format": {
+    "container": "M4A",
+    "codec": "AAC-LC",
+    "sample_rate_hz": 48000,
+    "channels": 1
+  },
+  "files": [
+    {
+      "path": "names/apple.m4a",
+      "spoken_text": "Apple.",
+      "duration_sec": 0.606,
+      "bytes": 13368
+    },
+    {
+      "path": "names/banana.m4a",
+      "spoken_text": "Banana.",
+      "duration_sec": 0.803,
+      "bytes": 15445
+    },
+    {
+      "path": "names/strawberry.m4a",
+      "spoken_text": "Strawberry.",
+      "duration_sec": 0.941,
+      "bytes": 17404
+    },
+    {
+      "path": "names/milk.m4a",
+      "spoken_text": "Milk.",
+      "duration_sec": 0.621,
+      "bytes": 13557
+    },
+    {
+      "path": "names/cheese.m4a",
+      "spoken_text": "Cheese.",
+      "duration_sec": 0.704,
+      "bytes": 13433
+    },
+    {
+      "path": "names/corn.m4a",
+      "spoken_text": "Corn.",
+      "duration_sec": 0.616,
+      "bytes": 12650
+    },
+    {
+      "path": "names/bamboo.m4a",
+      "spoken_text": "Bamboo.",
+      "duration_sec": 0.726,
+      "bytes": 14433
+    },
+    {
+      "path": "names/pear.m4a",
+      "spoken_text": "Pear.",
+      "duration_sec": 0.519,
+      "bytes": 11584
+    },
+    {
+      "path": "names/broccoli.m4a",
+      "spoken_text": "Broccoli.",
+      "duration_sec": 0.779,
+      "bytes": 15215
+    },
+    {
+      "path": "names/carrot.m4a",
+      "spoken_text": "Carrot.",
+      "duration_sec": 0.594,
+      "bytes": 12124
+    },
+    {
+      "path": "names/juice.m4a",
+      "spoken_text": "Orange juice.",
+      "duration_sec": 1.178,
+      "bytes": 20160
+    },
+    {
+      "path": "names/blueberry.m4a",
+      "spoken_text": "Blueberry.",
+      "duration_sec": 0.803,
+      "bytes": 15645
+    },
+    {
+      "path": "orders/apple.m4a",
+      "spoken_text": "An apple, please!",
+      "duration_sec": 1.722,
+      "bytes": 28719
+    },
+    {
+      "path": "orders/banana.m4a",
+      "spoken_text": "A banana, please!",
+      "duration_sec": 1.713,
+      "bytes": 28242
+    },
+    {
+      "path": "orders/strawberry.m4a",
+      "spoken_text": "A strawberry, please!",
+      "duration_sec": 1.885,
+      "bytes": 31355
+    },
+    {
+      "path": "orders/milk.m4a",
+      "spoken_text": "Some milk, please!",
+      "duration_sec": 1.836,
+      "bytes": 30742
+    },
+    {
+      "path": "orders/cheese.m4a",
+      "spoken_text": "Some cheese, please!",
+      "duration_sec": 1.855,
+      "bytes": 31898
+    },
+    {
+      "path": "orders/corn.m4a",
+      "spoken_text": "Some corn, please!",
+      "duration_sec": 1.841,
+      "bytes": 30608
+    },
+    {
+      "path": "orders/bamboo.m4a",
+      "spoken_text": "Some bamboo, please!",
+      "duration_sec": 2.018,
+      "bytes": 33358
+    },
+    {
+      "path": "orders/pear.m4a",
+      "spoken_text": "A pear, please!",
+      "duration_sec": 1.549,
+      "bytes": 26022
+    },
+    {
+      "path": "orders/broccoli.m4a",
+      "spoken_text": "Some broccoli, please!",
+      "duration_sec": 2.071,
+      "bytes": 34250
+    },
+    {
+      "path": "orders/carrot.m4a",
+      "spoken_text": "A carrot, please!",
+      "duration_sec": 1.611,
+      "bytes": 26861
+    },
+    {
+      "path": "orders/juice.m4a",
+      "spoken_text": "Some orange juice, please!",
+      "duration_sec": 2.301,
+      "bytes": 38468
+    },
+    {
+      "path": "orders/blueberry.m4a",
+      "spoken_text": "Some blueberries, please!",
+      "duration_sec": 2.239,
+      "bytes": 36898
+    },
+    {
+      "path": "responses/yum.m4a",
+      "spoken_text": "Yum!",
+      "duration_sec": 0.565,
+      "bytes": 12510
+    },
+    {
+      "path": "responses/thank-you.m4a",
+      "spoken_text": "Thank you!",
+      "duration_sec": 0.754,
+      "bytes": 14731
+    },
+    {
+      "path": "responses/full.m4a",
+      "spoken_text": "I'm full!",
+      "duration_sec": 0.826,
+      "bytes": 15592
+    },
+    {
+      "path": "colors/red.m4a",
+      "spoken_text": "Red!",
+      "duration_sec": 0.484,
+      "bytes": 11417
+    },
+    {
+      "path": "colors/yellow.m4a",
+      "spoken_text": "Yellow!",
+      "duration_sec": 0.642,
+      "bytes": 13423
+    },
+    {
+      "path": "colors/green.m4a",
+      "spoken_text": "Green!",
+      "duration_sec": 0.611,
+      "bytes": 12667
+    },
+    {
+      "path": "colors/orange.m4a",
+      "spoken_text": "Orange!",
+      "duration_sec": 0.8,
+      "bytes": 15232
+    },
+    {
+      "path": "colors/blue.m4a",
+      "spoken_text": "Blue!",
+      "duration_sec": 0.515,
+      "bytes": 11739
+    }
+  ]
+}

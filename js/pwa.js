@@ -6,7 +6,7 @@ export function registerPWA() {
     return;
   }
   navigator.serviceWorker.register('./sw.js').then(reg => {
-    // Gently pre-warm numbers and common words in the background after registration
+    // Gently pre-warm numbers, words, mom lines, and room videos in the background
     if (reg.active) warmOfflineAudio();
     navigator.serviceWorker.ready.then(() => warmOfflineAudio());
   }).catch(() => {});
@@ -33,12 +33,17 @@ let warmed = false;
 function warmOfflineAudio() {
   if (warmed) return;
   warmed = true;
-  // Background-fetch audio files in small batches so offline play works across all 100 floors
+  // Background-fetch audio and video files in small batches so offline play works across all 110 floors
   const urls = [];
+  for (let i = 1; i <= 10; i++) urls.push(`./assets/audio/numbers/b${i}.m4a`);
   for (let i = 1; i <= 100; i++) urls.push(`./assets/audio/numbers/${i}.m4a`);
   [
     'up', 'down', 'open', 'quest-prefix', 'bear', 'rabbit', 'frog', 'fox', 'panda', 'duck',
     'nibble', 'roll', 'blow', 'catch', 'ring', 'sing', 'splash', 'look', 'grow', 'pop',
+    'honk', 'dig', 'swim', 'halfway', 'jump', 'wave', 'wiggle', 'spin',
+    'window', 'lantern', 'teapot', 'flower', 'horse', 'apple', 'sun', 'moon',
+    'telescope', 'water', 'towel', 'strawberry', 'car', 'firetruck', 'bus',
+    'gem', 'fish', 'turtle', 'jellyfish', 'drum',
   ].forEach(w => urls.push(`./assets/audio/words/${w}.m4a`));
   urls.push('./assets/audio/words/tap.wav');
   [
@@ -46,8 +51,11 @@ function warmOfflineAudio() {
     'elephant-invite', 'elephant-praise', 'dog-invite', 'dog-praise', 'squirrel-invite',
     'squirrel-praise', 'bird-invite', 'bird-praise', 'duck-invite', 'duck-pop',
     'fox-invite', 'fox-praise', 'rabbit-invite', 'rabbit-praise', 'quest-praise',
+    'garage-invite', 'garage-praise', 'cave-invite', 'cave-praise',
+    'aquarium-invite', 'aquarium-praise', 'ten-praise',
   ].forEach(m => urls.push(`./assets/audio/mom/${m}.m4a`));
   [
+    'garage', 'cave', 'aquarium',
     'bear', 'panda', 'cat', 'elephant', 'dog',
     'squirrel', 'bird', 'duck', 'fox', 'rabbit',
   ].forEach(v => urls.push(`./assets/videos/${v}.mp4`));

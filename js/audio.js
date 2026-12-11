@@ -129,7 +129,7 @@ class AudioEngine {
 
   playKeypad(digit = 0) {
     const scale = [523.25, 587.33, 659.25, 698.46, 783.99, 880.0, 987.77, 1046.5, 1174.66, 1318.5];
-    const f = scale[digit % scale.length];
+    const f = scale[Math.abs(digit) % scale.length];
     this._tone(f, f * 1.02, 0.12, 'triangle', 0.22);
   }
 
@@ -162,7 +162,7 @@ class AudioEngine {
   }
 
   playPop(step = 1) {
-    const base = 360 + (step - 1) * 85;
+    const base = 360 + ((step - 1) % 10) * 55;
     this._tone(base, base * 2.1, 0.09, 'sine', 0.28);
   }
 
@@ -176,8 +176,46 @@ class AudioEngine {
     this._tone(1760.0, 1760.0, 0.35, 'triangle', 0.1, 0.01);
   }
 
+  playHonk(idx = 0) {
+    const base = idx % 3 === 1 ? 520 : idx % 3 === 2 ? 360 : 440;
+    this._tone(base, base * 1.01, 0.11, 'sawtooth', 0.14, 0);
+    this._tone(base * 1.25, base * 1.26, 0.14, 'triangle', 0.16, 0.13);
+  }
+
+  playDig(idx = 0) {
+    const notes = [880, 1046.5, 1174.66, 1318.51, 1567.98];
+    const f = notes[idx % notes.length];
+    this._tone(300, 180, 0.07, 'triangle', 0.2, 0);
+    this._tone(f, f * 1.05, 0.24, 'sine', 0.2, 0.05);
+    this._tone(f * 1.5, f * 1.5, 0.18, 'triangle', 0.12, 0.1);
+  }
+
+  playSwim(idx = 0) {
+    const base = 340 + (idx % 5) * 65;
+    this._tone(base, base * 1.65, 0.11, 'sine', 0.22, 0);
+    this._tone(base * 1.3, base * 2.0, 0.11, 'sine', 0.16, 0.09);
+  }
+
+  playWiggle() {
+    this._tone(420, 620, 0.09, 'sine', 0.2, 0);
+    this._tone(620, 380, 0.09, 'sine', 0.2, 0.09);
+    this._tone(380, 680, 0.12, 'sine', 0.2, 0.18);
+  }
+
+  playSpin() {
+    [523.25, 659.25, 783.99, 1046.5, 1318.5].forEach((f, i) => {
+      this._tone(f, f * 1.04, 0.1, 'triangle', 0.18, i * 0.055);
+    });
+  }
+
+  playHalfway() {
+    [523.25, 659.25, 783.99].forEach((f, i) => {
+      this._tone(f, f * 1.02, 0.2, 'triangle', 0.2, i * 0.07);
+    });
+  }
+
   playNote(idx = 0) {
-    const notes = [523.25, 659.25, 783.99, 1046.5];
+    const notes = [523.25, 587.33, 659.25, 783.99, 880, 1046.5];
     const f = notes[idx % notes.length];
     this._tone(f, f * 1.03, 0.26, 'sine', 0.22);
   }
@@ -203,14 +241,26 @@ class AudioEngine {
     } else if (sfx === 'chomp') {
       this._tone(240, 140, 0.08, 'triangle', 0.22, 0);
       this._tone(260, 150, 0.08, 'triangle', 0.22, 0.12);
+    } else if (sfx === 'bell') {
+      this.playBell();
+    } else if (sfx === 'splash') {
+      this.playSplash();
+    } else if (sfx === 'pop') {
+      this.playPop(3);
+    } else if (sfx === 'dig') {
+      this.playDig(2);
+    } else if (sfx === 'honk') {
+      this.playHonk(0);
+    } else if (sfx === 'star') {
+      this.playStar(3);
     } else {
       this.playStar(2);
     }
   }
 
   playCelebration() {
-    [523.25, 659.25, 783.99, 1046.5].forEach((f, i) => {
-      this._tone(f, f, 0.28, 'triangle', 0.2, i * 0.09);
+    [523.25, 659.25, 783.99, 1046.5, 1318.51].forEach((f, i) => {
+      this._tone(f, f, 0.28, 'triangle', 0.2, i * 0.08);
     });
   }
 }

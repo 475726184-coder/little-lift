@@ -1,0 +1,203 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1,maximum-scale=1,user-scalable=no,viewport-fit=cover">
+  <meta name="theme-color" content="#345846">
+  <meta name="apple-mobile-web-app-capable" content="yes">
+  <meta name="apple-mobile-web-app-status-bar-style" content="default">
+  <meta name="apple-mobile-web-app-title" content="Little Fridge">
+  <title>动物小冰箱 · Little Fridge</title>
+  <link rel="manifest" href="../manifest.webmanifest">
+  <link rel="apple-touch-icon" href="../assets/icons/apple-touch-icon.png">
+  <link rel="icon" type="image/png" sizes="192x192" href="../assets/icons/icon-192.png">
+  <link rel="stylesheet" href="./css/fridge.css">
+</head>
+<body>
+  <header class="topbar">
+    <div class="brand">
+      <span class="brand-badge" aria-hidden="true">🍎</span>
+      <div class="brand-text">
+        <strong>Little Fridge</strong>
+        <small class="brand-sub">动物喂食厨房</small>
+      </div>
+    </div>
+    <div class="top-actions">
+      <a class="pill nav-pill" href="../index.html" aria-label="切换到数字电梯">
+        <span aria-hidden="true">↕</span>
+        <span class="pill-text">电梯</span>
+      </a>
+      <button id="modeToggleBtn" class="pill mode-pill active" type="button" aria-label="切换点单与自由喂食模式">
+        <span aria-hidden="true">🎯</span>
+        <span id="modeLabel">点单</span>
+      </button>
+      <button id="passportBtn" class="pill" type="button" aria-label="美食贴纸册">
+        <span aria-hidden="true">⭐</span>
+        <span id="stampCount">0/12</span>
+      </button>
+      <button id="soundBtn" class="pill icon-pill" type="button" aria-pressed="true" aria-label="声音开关">🔊</button>
+      <button id="parentBtn" class="pill icon-pill" type="button" aria-label="家长指南">⚙️</button>
+    </div>
+  </header>
+
+  <main class="app-shell">
+    <!-- Left / Top: Cozy Animal Dining Stage -->
+    <section class="dining-stage" id="diningStage" aria-label="小动物餐桌舞台">
+      <div class="dining-frame">
+        <div class="dining-scene" id="diningScene">
+          <div class="dining-wall" aria-hidden="true">
+            <div class="bunting"><span></span><span></span><span></span><span></span><span></span></div>
+          </div>
+          <div class="dining-table" aria-hidden="true">
+            <div class="table-placemat"></div>
+          </div>
+
+          <!-- Top Interactive Request Speech Bubble (click to replay!) -->
+          <button id="requestBubble" class="request-bubble" type="button" aria-label="点击重听小动物的话">
+            <span id="requestText">An apple, please!</span>
+          </button>
+
+          <!-- Top-right Per-Animal Belly Fullness Hearts -->
+          <div class="belly-badge" id="bellyBadge" aria-label="小动物饱腹度">
+            <span id="bellyHearts">🤍🤍🤍</span>
+          </div>
+
+          <!-- Exact Painted-Rect Character Actor Box -->
+          <div class="actor-box" id="actorBox">
+            <div class="character-canvas" id="characterCanvas">
+              <!-- Layer 1: Original wool-felt character PNG -->
+              <img id="guestImg" class="guest-img" src="../assets/rooms/characters/bear.png" alt="Bear" decoding="async">
+              <!-- Layer 2: Authentic wool-felt closed-mouth patch (zero flat beige patch!) -->
+              <img id="mouthClosedImg" class="mouth-layer mouth-closed" alt="" hidden aria-hidden="true">
+              <!-- Layer 3: Lower-jaw cavity, sip seal, eyelids & rosy cheeks -->
+              <svg id="faceBackSvg" class="face-svg face-back" aria-hidden="true"></svg>
+              <!-- Layer 4: Single continuous food / milk cup element -->
+              <div id="activeFoodItem" class="active-food-item" hidden aria-hidden="true"></div>
+              <!-- Layer 5: Feathered original-art nose + upper lip occlusion PNG (unbroken black nose!) -->
+              <img id="mouthUpperImg" class="mouth-layer mouth-upper" alt="" hidden aria-hidden="true">
+              <!-- Optional ?debug=1 alignment crosshair overlay -->
+              <svg id="debugSvg" class="face-svg debug-svg" hidden aria-hidden="true"></svg>
+            </div>
+            <!-- Accessible hit button over animal to replay request or say hello -->
+            <button id="guestTapBtn" class="guest-tap-btn" type="button" aria-label="点击小动物重听请求"></button>
+          </div>
+
+          <!-- Ceramic Dining Plate -->
+          <div class="dining-plate" id="diningPlate" aria-hidden="true"></div>
+
+          <!-- Independent Stationary Table Prop Layer (empty glass stays rock-solid during celebration jump!) -->
+          <div id="tablePropLayer" class="table-prop-layer" hidden aria-hidden="true"></div>
+
+          <!-- Layer 5: Crumbs, Hearts & Confetti FX -->
+          <div id="fxLayer" class="fx-layer" aria-hidden="true"></div>
+        </div>
+      </div>
+
+      <!-- Desktop/iPad Landscape Guest Switcher Strip (hidden in compact mobile portrait, accessible via drawer) -->
+      <div class="guest-bar desktop-only" id="desktopGuestBar" aria-label="切换小动物食客"></div>
+    </section>
+
+    <!-- Right / Bottom: Task-Focused Open Fridge Shelf -->
+    <section class="fridge-panel" id="fridgePanel" aria-label="冰箱货架">
+      <div class="shelf-head">
+        <div class="shelf-title-wrap">
+          <span class="shelf-title">🧊 冰箱货架</span>
+          <span class="round-pill" id="roundBadge">第 1 轮 · 认识苹果</span>
+        </div>
+        <button id="doorPeekBtn" class="pill mini-pill desktop-only" type="button" aria-label="开关冰箱门">🚪 关门</button>
+      </div>
+
+      <!-- Desktop Color Magnets (visible in Free Mode on desktop) -->
+      <div class="color-magnets" id="desktopColorTabs" role="tablist" aria-label="颜色冰箱贴筛选" hidden></div>
+
+      <div class="fridge-body" id="fridgeBody">
+        <div class="fridge-light-glow" aria-hidden="true"></div>
+        <div class="foods-shelves two-up" id="foodsGrid" aria-label="本轮食物货架"></div>
+
+        <!-- Optional Playful Closed Door Cover -->
+        <button id="fridgeClosedCover" class="fridge-closed-cover" type="button" hidden aria-label="打开冰箱门">
+          <span class="cover-handle"></span>
+          <span class="cover-badge">
+            <strong>👋</strong>
+            <b>Open Fridge!</b>
+          </span>
+        </button>
+      </div>
+
+      <!-- Clean Bottom Action Footer (matches Page 5 portrait spec!) -->
+      <div class="shelf-footer">
+        <button id="replayBtn" class="footer-link" type="button" aria-label="再听一遍当前英文">
+          <span aria-hidden="true">↻</span>
+          <span>再听一遍</span>
+        </button>
+        <button id="openGuestsBtn" class="footer-link mobile-only" type="button" aria-label="切换小动物">
+          <span aria-hidden="true">🐻</span>
+          <span>换食客</span>
+        </button>
+        <button id="moreFoodsBtn" class="footer-link primary-link" type="button" aria-label="展开更多食物与自由挑选">
+          <span id="moreFoodsLabel">更多食物 ›</span>
+        </button>
+      </div>
+    </section>
+  </main>
+
+  <!-- Floating Drag Ghost (only visible while actively dragging outside card) -->
+  <div id="dragGhost" class="drag-ghost" hidden aria-hidden="true"></div>
+
+  <!-- Slide-Up Drawer for Full 12 Foods, Color Magnets & 6 Animals (keeps portrait 390x844 uncluttered!) -->
+  <dialog id="drawerDialog" class="drawer-modal">
+    <div class="drawer-head">
+      <h2 id="drawerTitle">🧊 更多食物与食客</h2>
+      <button class="pill mini-pill" id="closeDrawerBtn" type="button">收起</button>
+    </div>
+
+    <div class="drawer-section">
+      <div class="drawer-label">小动物食客</div>
+      <div class="guest-bar drawer-guests" id="drawerGuestBar"></div>
+    </div>
+
+    <div class="drawer-section">
+      <div class="drawer-label-row">
+        <span class="drawer-label">按颜色挑食物（选中即带回同屏舞台）</span>
+        <button id="drawerFreeBtn" class="pill mini-pill" type="button">自由喂食</button>
+      </div>
+      <div class="color-magnets drawer-colors" id="drawerColorTabs" role="tablist"></div>
+      <div class="foods-shelves drawer-foods" id="drawerFoodsGrid"></div>
+    </div>
+  </dialog>
+
+  <!-- Sticker Passport Dialog -->
+  <dialog id="passportDialog" class="modal">
+    <div class="modal-head">
+      <h2>⭐ 动物厨房美食册</h2>
+      <button class="pill mini-pill" id="closePassport" type="button">关闭</button>
+    </div>
+    <p class="modal-sub" id="passportSummary">已点亮美食贴纸：0 / 12 · 累计喂食：0 次</p>
+    <div class="stamp-grid" id="stampGrid"></div>
+  </dialog>
+
+  <!-- Parent Guide Dialog -->
+  <dialog id="parentDialog" class="modal">
+    <div class="modal-head">
+      <h2>家长指南 · Little Fridge</h2>
+      <button class="pill mini-pill" id="closeParent" type="button">关闭</button>
+    </div>
+    <div class="guide-body">
+      <h3>🍎 2–3 岁三轮英语点单玩法</h3>
+      <ul>
+        <li><strong>第 1 轮（苹果 vs 香蕉）：</strong> 听小熊说 <em>“An apple, please!”</em>，轻点或拖到小熊嘴边，看苹果在唇边留下两口咬痕。</li>
+        <li><strong>第 2 轮（苹果 vs 草莓）：</strong> 同为红色水果辨词，强化英文听辨。</li>
+        <li><strong>第 3 轮（牛奶 vs 苹果）：</strong> 听 <em>“Some milk, please!”</em>，看小熊抬杯喝牛奶、液面下降，最后把空杯稳稳摆回桌上。</li>
+        <li><strong>零挫败引导：</strong> 拿错食物会温和读出所选食物名并重读原单；再次需要帮助时才轻亮正确卡片。点小熊或「再听一遍」随时重听。</li>
+      </ul>
+      <h3>🎙️ 音频与自由探索</h3>
+      <p>已内置全套 32 条 <code>en-US-AnaNeural</code> 高清英文录音，字幕与人声逐条一致，静音下也可完整看懂吃喝表演。点「更多食物」可随时展开 12 种食物与 6 只动物自由喂食。</p>
+      <div class="parent-footer">
+        <button id="resetProgressBtn" class="pill mini-pill" type="button">重置收集进度</button>
+      </div>
+    </div>
+  </dialog>
+
+  <script type="module" src="./js/main.js"></script>
+</body>
+</html>
