@@ -596,7 +596,7 @@ function createFeaturedSpotNode(room, spot, idx, animateIn = false) {
   btn.style.width = `${spot.w}%`;
   btn.style.height = `${spot.h}%`;
 
-  if (room.mode === 'pop-bubbles' || room.mode === 'blow-bubbles') {
+  if (room.mode === 'pop-bubbles') {
     btn.className = 'hotspot bubble-target';
     btn.style.setProperty('--delay', `${idx * 0.35}s`);
   } else if (room.mode === 'star-count') {
@@ -666,9 +666,8 @@ function handleFeaturedTap(room, spot, btn, idx) {
 
   pulseRoomVideo();
 
-  // Trigger mode-specific visuals, SFX & voice — every tapped item disappears cleanly!
+  // Trigger mode-specific visuals, SFX & voice
   if (room.mode === 'drum') {
-    btn.classList.add('popped-out');
     if (!roomHasVideo) {
       const v = drumClips[(stepNum - 1) % 3];
       if (v) {
@@ -723,14 +722,14 @@ function handleFeaturedTap(room, spot, btn, idx) {
     spawnNumberPop(cx, cy, stepNum);
     if (!roomHasVideo) playMotionAtlas(room);
   } else if (room.mode === 'star-count') {
-    btn.classList.add('popped-out');
+    btn.classList.add('lit', 'done-item');
     audioEngine.playStar(idx);
     const seq = [`numbers/${stepNum}`];
     if (isHalfway) seq.push('words/halfway');
     audioEngine.playSequence(seq, 0.05);
     spawnNumberPop(cx, cy - 5, stepNum);
   } else if (room.mode === 'water-flowers') {
-    btn.classList.add('popped-out');
+    btn.classList.add('done-item');
     audioEngine.playSplash();
     spawnWaterDrops(cx, cy - 10);
     spawnNumberPop(cx, cy - 8, stepNum);
@@ -739,7 +738,7 @@ function handleFeaturedTap(room, spot, btn, idx) {
     if (isHalfway) seq.push('words/halfway');
     audioEngine.playSequence(seq, 0.05);
   } else if (room.mode === 'count-items') {
-    btn.classList.add('popped-out');
+    btn.classList.add('done-item');
     audioEngine.playAnimalSfx('chomp');
     spawnNumberPop(cx, cy, stepNum);
     if (!roomHasVideo) playMotionAtlas(room);
@@ -747,32 +746,28 @@ function handleFeaturedTap(room, spot, btn, idx) {
     if (isHalfway) seq.push('words/halfway');
     audioEngine.playSequence(seq, 0.05);
   } else if (room.mode === 'bird-notes') {
-    btn.classList.add('swam-away');
+    btn.classList.add('done-item');
     audioEngine.playNote(stepNum - 1);
     spawnNumberPop(cx, cy, stepNum);
     const seq = stepNum === 1 ? [room.actionAudio, 'numbers/1'] : [`numbers/${stepNum}`];
     if (isHalfway) seq.push('words/halfway');
     audioEngine.playSequence(seq, 0.05);
   } else if (room.mode === 'blow-bubbles') {
-    btn.classList.add('popped-out');
     audioEngine.playPop(stepNum);
-    spawnRisingBubbles(cx, cy);
+    spawnInteractiveSoapBubble(room, stepNum);
     spawnNumberPop(cx, cy - 6, stepNum);
     const seq = (stepNum === 1 || stepNum === 6) ? [room.actionAudio, `numbers/${stepNum}`] : [`numbers/${stepNum}`];
     if (isHalfway) seq.push('words/halfway');
     audioEngine.playSequence(seq, 0.05);
   } else if (room.mode === 'ball-roll' || room.mode === 'ball-catch') {
-    btn.classList.add('popped-out');
     audioEngine.playKeypad(stepNum + 1);
-    spawnBallArc(cx, cy, room.mode === 'ball-catch' ? 28 : 16, -8, spot.label);
+    spawnBallArc(cx, cy, room.mode === 'ball-catch' ? 28 : 16, -8);
     spawnNumberPop(cx, cy - 10, stepNum);
     const seq = (stepNum === 1 || stepNum === 6) ? [room.actionAudio, `numbers/${stepNum}`] : [`numbers/${stepNum}`];
     if (isHalfway) seq.push('words/halfway');
     audioEngine.playSequence(seq, 0.05);
   } else if (room.mode === 'bell-ring') {
-    btn.classList.add('popped-out');
     audioEngine.playBell();
-    spawnGemSparkles(cx, cy);
     spawnNumberPop(cx, cy, stepNum);
     const seq = (stepNum === 1 || stepNum === 6) ? [room.actionAudio, `numbers/${stepNum}`] : [`numbers/${stepNum}`];
     if (isHalfway) seq.push('words/halfway');
@@ -854,7 +849,11 @@ function renderThemedWave(info, wave, animateIn = false) {
       if (litIds.has(pos.id) || phase !== 'open') return;
       audioEngine.unlock();
       litIds.add(pos.id);
-      b.classList.add('popped-out');
+      if (info.isBasement || isBalloon) {
+        b.classList.add('popped-out');
+      } else {
+        b.classList.add('lit', 'done-item');
+      }
       roundCount++;
       const isHalfway = roundCount === 5;
       if (isBalloon) {
@@ -994,14 +993,14 @@ function spawnWaterDrops(xPct, yPct) {
   }
 }
 
-function spawnBallArc(xPct, yPct, txPct, tyPct, emoji = '⚽') {
+function spawnBallArc(xPct, yPct, txPct, tyPct) {
   const b = document.createElement('span');
   b.className = 'fx-ball';
   b.style.left = `${xPct}%`;
   b.style.top = `${yPct}%`;
   b.style.setProperty('--tx', `${txPct * 6}px`);
   b.style.setProperty('--ty', `${tyPct * 4}px`);
-  b.textContent = emoji;
+  b.textContent = '⚽';
   el('fxLayer').append(b);
   setTimeout(() => b.remove(), 950);
 }

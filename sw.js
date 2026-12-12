@@ -1,4 +1,4 @@
-const CACHE_NAME = 'little-lift-v12';
+const CACHE_NAME = 'little-lift-v13';
 
 const CORE_ASSETS = [
   './',
